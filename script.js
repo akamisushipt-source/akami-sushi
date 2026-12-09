@@ -11,23 +11,24 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  /* ---------- Mobile menu ---------- */
+  /* ---------- Mobile menu (pages without it, e.g. policies, skip safely) ---------- */
   var burger = document.getElementById("burger");
   var mobileMenu = document.getElementById("mobileMenu");
   function closeMenu() {
+    if (!burger || !mobileMenu) return;
     burger.classList.remove("open");
     mobileMenu.classList.remove("open");
     mobileMenu.setAttribute("aria-hidden", "true");
     burger.setAttribute("aria-expanded", "false");
-    burger.setAttribute("aria-label", "Open menu");
+    burger.setAttribute("aria-label", window.AkamiT ? window.AkamiT("burger_open") : "Menu");
     document.body.style.overflow = "";
   }
-  burger.addEventListener("click", function () {
+  if (burger && mobileMenu) burger.addEventListener("click", function () {
     var open = mobileMenu.classList.toggle("open");
     burger.classList.toggle("open", open);
     mobileMenu.setAttribute("aria-hidden", String(!open));
     burger.setAttribute("aria-expanded", String(open));
-    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    burger.setAttribute("aria-label", window.AkamiT ? window.AkamiT(open ? "burger_close" : "burger_open") : "Menu");
     document.body.style.overflow = open ? "hidden" : "";
     if (open) {
       Array.prototype.forEach.call(mobileMenu.querySelectorAll("a"), function (a, i) {
@@ -35,7 +36,7 @@
       });
     }
   });
-  mobileMenu.querySelectorAll("a").forEach(function (a) {
+  if (mobileMenu) mobileMenu.querySelectorAll("a").forEach(function (a) {
     a.addEventListener("click", closeMenu);
   });
   document.addEventListener("keydown", function (e) {
@@ -81,19 +82,25 @@
     }, { passive: true });
   }
 
-  /* ---------- Lightbox ---------- */
+  /* ---------- Lightbox (homepage only) ---------- */
   var items = Array.prototype.slice.call(document.querySelectorAll(".gal-item"));
   var lb = document.getElementById("lightbox");
+  if (lb && items.length) {
   var lbImg = document.getElementById("lbImg");
   var lbCap = document.getElementById("lbCap");
   var current = 0, lastFocus = null;
 
+  function capText(item) {
+    var key = item.getAttribute("data-cap-key");
+    if (key && window.AkamiT) return window.AkamiT(key);
+    return item.getAttribute("data-cap") || item.querySelector("img").alt;
+  }
   function openLb(i) {
     current = (i + items.length) % items.length;
     var img = items[current].querySelector("img");
     lbImg.src = img.src;
     lbImg.alt = img.alt;
-    lbCap.textContent = items[current].getAttribute("data-cap") || img.alt;
+    lbCap.textContent = capText(items[current]);
     if (!lb.classList.contains("open")) {
       lastFocus = document.activeElement;
       lb.classList.add("open");
@@ -121,6 +128,17 @@
     if (e.key === "Escape") closeLb();
     if (e.key === "ArrowLeft") openLb(current - 1);
     if (e.key === "ArrowRight") openLb(current + 1);
+    if (e.key === "Tab") {
+      /* simple focus trap within the lightbox */
+      var btns = [document.getElementById("lbClose"), document.getElementById("lbPrev"), document.getElementById("lbNext")];
+      var first = btns[0], last = btns[btns.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  document.addEventListener("akami:langchange", function () {
+    if (lb.classList.contains("open")) lbCap.textContent = capText(items[current]);
+    burger.setAttribute("aria-label", (window.AkamiT ? window.AkamiT("burger_open") : "Menu"));
   });
   /* touch swipe */
   var touchX = null;
@@ -131,6 +149,7 @@
     if (Math.abs(dx) > 48) openLb(dx < 0 ? current + 1 : current - 1);
     touchX = null;
   }, { passive: true });
+  } /* end lightbox (homepage only) */
 
   /* ---------- Opening status (Europe/Lisbon) ----------
      Lunch 12:00–15:30 · Dinner 19:00–22:30 · every day */
@@ -151,21 +170,22 @@
     var mm = String(m % 60).padStart(2, "0");
     return h + ":" + mm;
   }
+  function T(k) { return window.AkamiT ? window.AkamiT(k) : k; }
   function updateStatus() {
     var n = lisbonNow();
     var text, open = false;
     if (n.mins >= 720 && n.mins < 930) {           /* 12:00–15:30 */
       open = true;
-      text = "Open now · Lunch until " + fmt(930);
+      text = T("status_open_lunch").replace("{t}", fmt(930));
     } else if (n.mins >= 1140 && n.mins < 1350) {  /* 19:00–22:30 */
       open = true;
-      text = "Open now · Dinner until " + fmt(1350);
+      text = T("status_open_dinner").replace("{t}", fmt(1350));
     } else if (n.mins < 720) {
-      text = "Opens today at Lunch · 12:00";
+      text = T("status_opens_lunch");
     } else if (n.mins < 1140) {
-      text = "Reopens for Dinner · 19:00";
+      text = T("status_reopens_dinner");
     } else {
-      text = "Closed · Back tomorrow at Lunch · 12:00";
+      text = T("status_closed");
     }
     document.querySelectorAll("[data-status]").forEach(function (el) {
       el.textContent = text;
@@ -182,12 +202,13 @@
       var isToday = parseInt(li.getAttribute("data-day"), 10) === n.day;
       li.classList.toggle("today", isToday);
       var name = li.querySelector(".d-name");
-      if (name) name.classList.toggle("today", isToday);
+      if (name) { name.classList.toggle("today", isToday); name.setAttribute("data-today", T("today")); }
     });
     return n;
   }
   updateStatus();
   setInterval(updateStatus, 30000);
+  document.addEventListener("akami:langchange", updateStatus);
 
   /* ---------- Hide floating CTA over reservation/footer ---------- */
   var floatReserve = document.getElementById("floatReserve");
