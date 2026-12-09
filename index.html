@@ -1,463 +1,496 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akami Sushi Lisboa — The Art of Japanese Dining</title>
+<meta name="description" content="Akami Sushi, Lisbon — authentic Japanese cuisine in the heart of the city. Fresh sushi, sashimi and signature rolls. Open every day: lunch 12:00–15:30, dinner 19:00–22:30. Reserve your table.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://akamisushi.pt/">
+<meta property="og:type" content="restaurant">
+<meta property="og:site_name" content="Akami Sushi Lisboa">
+<meta property="og:title" content="Akami Sushi Lisboa — The Art of Japanese Dining">
+<meta property="og:description" content="Authentic Japanese cuisine in Lisbon. Fresh sushi, sashimi and signature rolls. Open every day, lunch & dinner. Book via TheFork.">
+<meta property="og:url" content="https://akamisushi.pt/">
+<meta property="og:image" content="https://akamisushi.pt/images/opt/hero-platter.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Akami Sushi Lisboa — The Art of Japanese Dining">
+<meta name="twitter:description" content="Authentic Japanese cuisine in Lisbon. Open every day: 12:00–15:30 & 19:00–22:30.">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" href="images/opt/logo-small.png">
+<link rel="preload" as="image" href="images/opt/hero-platter.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-1009915336">
-</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-1009915336"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'AW-1009915336');
 </script>
-  <script>
-  function showImage(src) {
-    // Create overlay
-    const overlay = document.createElement("div");
-    overlay.style = `
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: rgba(0, 0, 0, 0.95);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      z-index: 9999;
-    `;
-
-    // Create image element
-    const img = document.createElement("img");
-    img.src = src;
-    img.style = `
-      max-width: 90vw;
-      max-height: 90vh;
-      border-radius: 1rem;
-      box-shadow: 0 0 30px rgba(255,255,255,0.3);
-    `;
-
-    // Create close (X) button
-    const closeBtn = document.createElement("div");
-    closeBtn.innerHTML = "&times;";
-    closeBtn.style = `
-      position: absolute;
-      top: 20px;
-      right: 30px;
-      font-size: 48px;
-      font-weight: bold;
-      color: white;
-      cursor: pointer;
-      z-index: 10000;
-      user-select: none;
-    `;
-
-    closeBtn.onclick = () => {
-      document.body.removeChild(overlay);
-    };
-
-    // Append elements
-    overlay.appendChild(img);
-    overlay.appendChild(closeBtn);
-    document.body.appendChild(overlay);
-  }
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Akami Sushi",
+  "alternateName": "赤味寿司",
+  "url": "https://akamisushi.pt/",
+  "image": "https://akamisushi.pt/images/opt/hero-platter.jpg",
+  "servesCuisine": ["Japanese", "Sushi"],
+  "priceRange": "€€",
+  "telephone": "+351217160316",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Conselheiro José Silvestre Ribeiro 8A",
+    "addressLocality": "Lisbon",
+    "addressCountry": "PT"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 38.75984, "longitude": -9.18046 },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Akami+Sushi+Lisbon",
+  "acceptsReservations": "https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "12:00", "closes": "15:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "19:00", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "12:00", "closes": "15:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "19:00", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "12:00", "closes": "15:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "19:00", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "15:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "19:00", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "12:00", "closes": "15:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "19:00", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "15:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "19:00", "closes": "22:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "15:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "19:00", "closes": "22:30" }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/akamisushilisboa",
+    "https://www.facebook.com/Akamisushipt"
+  ]
+}
 </script>
-
-
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Akami Sushi Lisboa</title>
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<!-- Font Awesome for social icons -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            serif: ['Playfair Display', 'serif'],
-          },
-          colors: {
-            akami: '#B91C1C'
-          }
-        }
-      }
-    };
-    
-  </script>
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-    .fade-in {
-      opacity: 0;
-      animation: fadeIn 1.2s forwards;
-    }
-    @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-  </style>
-
-  <style>
-@keyframes fadeSlider {
-  0%, 100% {opacity: 0;}
-  10%, 30% {opacity: 1;}
-}
-.animate-fade-slider {
-  animation: fadeSlider 12s infinite;
-  position: absolute;
-}
-.animate-fade-slider.delay-1 {
-  animation-delay: 4s;
-}
-.animate-fade-slider.delay-2 {
-  animation-delay: 8s;
-}
-
-
-    section {
-  border: 1px solid #e5e7eb; /* light gray */
-  border-radius: 12px;
-  padding: 2rem;
-  margin: 2rem 0;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
-}
-
-    
-</style>
-<style>
-  .logo-glow {
-    animation: glow 2s ease-in-out infinite alternate, bounce 2s infinite;
-  }
-
-  @keyframes glow {
-    from {
-      filter: drop-shadow(0 0 5px #f43f5e);
-    }
-    to {
-      filter: drop-shadow(0 0 20px #f43f5e);
-    }
-  }
-
-  @keyframes bounce {
-    0%, 100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(-8px);
-    }
-  }
-</style>
-
 </head>
+<body>
 
-<script>
-  function showImage(src) {
-    const overlay = document.createElement("div");
-    overlay.style = "position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.9);display:flex;justify-content:center;align-items:center;z-index:9999;";
-    const img = document.createElement("img");
-    img.src = src;
-    img.style = "max-width:90vw;max-height:90vh;border-radius:1rem;";
-    overlay.onclick = () => document.body.removeChild(overlay);
-    overlay.appendChild(img);
-    document.body.appendChild(overlay);
-  }
-</script>
+<!-- ============ NAVIGATION ============ -->
+<nav class="nav" id="nav" aria-label="Main navigation">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Akami Sushi — home">
+      <img src="images/opt/logo-small.png" alt="Akami Sushi logo" width="46" height="46">
+      <span>
+        <span class="b-name">AKAMI</span>
+        <span class="b-sub" style="display:block">Sushi · Lisboa</span>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a class="nl" href="#top">Home</a></li>
+      <li><a class="nl" href="#menu">Menu</a></li>
+      <li><a class="nl" href="#story">Our Story</a></li>
+      <li><a class="nl" href="#gallery">Gallery</a></li>
+      <li><a class="nl" href="#contact">Contact</a></li>
+      <li><a class="btn btn-red nav-cta" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer">Book a Table</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
 
-<body class="bg-white text-gray-800 font-sans text-[18px] fade-in">
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#top">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#story">Our Story</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+  <a class="btn btn-red mm-cta" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer">Book a Table</a>
+  <p class="mm-hours">Every day · 12:00–15:30 · 19:00–22:30</p>
+</div>
 
-  
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <img class="hero-img" id="heroImg" src="images/opt/hero-platter.jpg" alt="Chef's sushi platter with nigiri, maki and sashimi at Akami Sushi" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="hero-jp" aria-hidden="true">赤味寿司<span>リスボン</span></div>
 
-  
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow rise">Akami Sushi — Lisbon</p>
+      <h1 class="rise d1">The Art of <span class="l2">Japanese Dining</span></h1>
+      <p class="hero-sub rise d2">Discover the art of sushi, where exceptional presentation meets the beauty of Japanese culinary tradition.</p>
+      <div class="hero-ctas rise d3">
+        <a class="btn btn-ghost" href="#menu">Explore Our Menu <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer">Reserve Your Table</a>
+      </div>
+    </div>
+  </div>
 
-  <div class="p-6 max-w-7xl mx-auto">
-  <header class="relative h-screen w-full overflow-hidden">
-  <!-- Background Image -->
-  <img src="images/bg.jpg" alt="Akami Sushi Background" class="absolute inset-0 w-full h-full object-cover z-0" />
+  <div class="scroll-hint" aria-hidden="true">Scroll<span class="line"></span></div>
 
-  <!-- Dark Overlay -->
-  <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
-
-  <!-- Centered Logo, Title & Language -->
-  <div class="relative z-20 flex flex-col items-center justify-center text-center h-full text-white px-4">
-    <!-- Logo and Title -->
-<img src="logo.png" alt="Akami Sushi Logo" class="w-36 md:w-48 lg:w-60 object-contain mb-4 logo-glow hover:scale-110 transition-transform duration-500">
-
-
-    <h1 class="text-4xl md:text-6xl font-serif tracking-wide mb-2">Akami Sushi</h1>
-
-    <!-- Subtitle (optional) -->
-    <p class="text-lg md:text-xl text-gray-200 mb-6">Authentic Japanese Cuisine in Lisbon</p>
-    <p class="text-lg md:text-xl text-gray-200 mb-6"> Lunch • Dinner •  <a href="#takeawayto">Takeaway</a></p>
-     <p class="text-lg md:text-xl text-gray-200 mb-6 flex flex-col md:flex-row gap-4 items-center justify-center">
-  For reservations, Call us @
-  <a href="tel:+351217160316" class="flex items-center gap-2 hover:text-gray-300 transition">
-    <i class="fas fa-phone text-white"></i>
-    <span class="text-white">+351 217 160 316</span>
-  </a> Or
-  <a href="https://wa.me/351920309613" target="_blank" class="flex items-center gap-2 hover:text-gray-300 transition">
-    <i class="fab fa-whatsapp text-white"></i>
-    <span class="text-white">Message on WhatsApp</span>
-  </a>
-</p>
-
-    
+  <div class="hero-meta">
+    <div class="wrap">
+      <span class="hm-item" id="openStatus"><span class="dot" aria-hidden="true"></span><span data-status>Open today · 12:00–15:30 &amp; 19:00–22:30</span></span>
+      <span class="hm-sep" aria-hidden="true"></span>
+      <span class="hm-item">Every Day <b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span>
+      <span class="hm-sep" aria-hidden="true"></span>
+      <a class="hm-item" href="tel:+351217160316"><i class="fas fa-phone" aria-hidden="true"></i> <b>+351 217 160 316</b></a>
     </div>
   </div>
 </header>
 
-
-<section class="relative w-full h-[80vh] overflow-hidden">
-  <div class="absolute inset-0 animate-fade-slider">
-    <img src="images/hero1.jpg" class="object-cover w-full h-full" alt="Sushi Slide 1">
-  </div>
-  <div class="absolute inset-0 animate-fade-slider delay-1">
-    <img src="images/hero2.jpg" class="object-cover w-full h-full" alt="Sushi Slide 2">
-  </div>
-  <div class="absolute inset-0 animate-fade-slider delay-2">
-    <img src="images/hero3.jpg" class="object-cover w-full h-full" alt="Sushi Slide 3">
-  </div>
-  <div class="absolute inset-0 flex items-center justify-center text-white text-center px-4">
-    <div>
-      <h1 class="text-5xl font-[Playfair Display] drop-shadow-lg">Akami Sushi</h1>
-      <p class="text-xl font-[Inter] mt-2 drop-shadow">Refined Japanese Cuisine in the Heart of Lisbon</p>
+<!-- ============ STORY / INTRODUCTION ============ -->
+<section class="on-light sec-pad" id="story">
+  <div class="wrap">
+    <div class="story-grid">
+      <div class="story-media rv">
+        <div class="seal" aria-hidden="true">赤味<br>寿司</div>
+        <img class="main-img rv-img" src="images/opt/interior-wide.jpg" alt="The warm dining room of Akami Sushi with paper lanterns and wooden tables" loading="lazy">
+        <img class="overlap" src="images/opt/sashimi.jpg" alt="Fresh salmon and tuna sashimi arranged on a fish-shaped platter" loading="lazy">
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow rv">Our Story</p>
+        <h2 class="rv d1">Where Tradition Meets the <em>Art of Sushi</em></h2>
+        <p class="lead rv d2">Welcome to <strong>Akami Sushi</strong>, where modern Japanese flavours meet the heart of Lisbon. We serve fresh, authentic sushi prepared with premium ingredients and warm hospitality.</p>
+        <p class="lead rv d2">Step inside and you will find an intimate room lit by paper lanterns — a calm space where every plate is composed with care, from our signature rolls to fresh sashimi cut to order.</p>
+        <p class="lead rv d3">Whether it is a relaxed lunch, an evening dinner with family and friends, or a quiet takeaway at home, our kitchen brings the craft of Japanese dining to you, every single day.</p>
+        <a class="btn btn-dark rv d3" href="#menu">Discover the Menu <span class="arr" aria-hidden="true">→</span></a>
+      </div>
     </div>
   </div>
 </section>
 
-    <section class="my-16 text-center">
-      <div data-lang="en">
-        <h2 class="text-5xl font-serif mb-6">🍣 About Us</h2>
-        <div style="text-align: center; display:inline-block;">
-        <link href="https://awards.infcdn.net/2024/circle_v2.css" rel="stylesheet"/>
-        <div id="circle-r-ribbon" onclick="if(event.target.nodeName.toLowerCase() != 'a') {window.open(this.querySelector('.r-ribbon_title').href);return 0;}" class=""> 
-          <div class="r-ribbon_ahead "> <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160px" height="160px" viewBox="0 0 160 160"> <defs> 
-          <path id="heading-arc" d="M 30 80 a 50 50 0 1 1 100 0"></path> </defs> <text class="r-ribbon_ahead-heading " fill="#000" text-anchor="middle">
-            <textPath startOffset="50%" xlink:href="#heading-arc">Recomendado</textPath> </text> </svg> </div> <p class="r-ribbon_year">2025</p>
-          <a href="https://pt.restaurantguru.com/Ss-Specialty-coffee-Lisbon-2" class="r-ribbon_title " target="_blank">Akami Sushi</a> 
-          <div class="r-ribbon_ahead r-ribbon_ahead-bottom">
-            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120px" height="120px" viewBox="0 0 120 120"> 
-              <defs> <path id="subheading-arc" d="M 12 60 a 48 48 0 0 0 96 0"></path> </defs> <text class="r-ribbon_ahead-subh" fill="#000" text-anchor="middle"> 
-                <textPath startOffset="50%" xlink:href="#subheading-arc"><a href="https://restaurantguru.com" target="_blank">Restaurant Guru</a></textPath> </text> </svg>
-          </div></div></div>
-        <p class="text-xl leading-relaxed max-w-3xl mx-auto fade-in">
-          Welcome to <strong>Akami Sushi</strong>, where modern Japanese flavors meet Lisbon’s heart. We serve fresh, authentic sushi with premium ingredients and warm hospitality.
-        </p>
-      </div>
-      <div data-lang="pt" style="display:none;">
-        <h2 class="text-5xl font-serif mb-6">🍣 Sobre Nós</h2>
-        <p class="text-xl leading-relaxed max-w-3xl mx-auto fade-in">
-          Bem-vindo ao <strong>Akami Sushi</strong>, onde os sabores japoneses modernos encontram o coração de Lisboa. Servimos sushi autêntico com ingredientes premium e hospitalidade calorosa.
-        </p>
-      </div>
-      <div data-lang="jp" style="display:none;">
-        <h2 class="text-5xl font-serif mb-6">🍣 店舗紹介</h2>
-        <p class="text-xl leading-relaxed max-w-3xl mx-auto fade-in">
-          <strong>赤味寿司</strong>へようこそ。リスボンの中心で、新鮮で本格的な日本料理をご提供しています。
-        </p>
-      </div>
-    </section>
-<section class="bg-white py-16 px-6 md:px-12">
-  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10">
-    
-    <!-- Image Collage -->
-    <div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
-      <img src="images/sushi1.jpg" alt="Sushi Dish" class="rounded-2xl shadow-lg object-cover h-48 w-full">
-      <img src="images/hotdish1.jpg" alt="Hot Dish" class="rounded-2xl shadow-lg object-cover h-48 w-full">
-      <img src="images/complimentary1.jpeg" alt="Complimentary Dish" class="rounded-2xl shadow-lg object-cover h-48 w-full">
-      <img src="images/sushi2.jpg" alt="Sushi Variety" class="rounded-2xl shadow-lg object-cover h-48 w-full">
+<!-- ============ SIGNATURE MENU ============ -->
+<section class="on-dark sec-pad" id="menu">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Signature Menu</p>
+      <h2 style="margin-top:20px">Crafted by Hand, <em>Served with Grace</em></h2>
+      <p class="lead" style="color:rgba(245,240,231,.72)">A selection from our kitchen — fresh fish, seasoned rice and meticulous presentation in every piece. Photographed dishes from our own menu.</p>
     </div>
 
-    <!-- Text Content -->
-  <div class="w-full md:w-1/2 text-gray-800">
-  <h2 class="text-3xl font-bold mb-4">Dine In Our Restaurant</h2>
-  <p class="mb-4 text-lg">
-    Step into the elegant world of <strong>Akami Sushi</strong>, where every detail is crafted for an unforgettable dine-in experience.
-    We offer a wide variety of expertly prepared <strong>sushis</strong>, flavorful <strong>hot dishes</strong>, and delicious <strong>complimentary items</strong> to surprise your palate.
-  </p>
-  <p class="text-lg">
-    Whether you're a sushi lover or trying Japanese cuisine for the first time, our menu caters to every taste. Relax, unwind, and let our chefs treat you to an authentic dining experience in the heart of Lisbon.
-  </p>
+    <div class="sig-grid">
+      <article class="sig-card rv">
+        <img class="bg" src="images/opt/sashimi.jpg" alt="Sashimi of salmon and tuna with cucumber" loading="lazy">
+        <div class="sig-body">
+          <span class="sig-no">— 01</span>
+          <h3>Sashimi</h3>
+          <p>Fresh cuts of salmon and tuna, served simply so the quality of the fish speaks for itself.</p>
+          <span class="sig-tag">Fresh Daily</span>
+        </div>
+      </article>
 
-  <!-- New Block: Lunch, Dinner, Takeaway -->
-  <h3 class="text-2xl font-semibold mt-8 mb-4">🍽️ Lunch, Dinner or Takeaway</h3>
-  <ul class="space-y-4 text-left text-gray-700">
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">🍱</span>
-      <span><strong>Perfect for Lunch:</strong> Drop by during your midday break and enjoy fresh, light sushi made with premium ingredients.</span>
-    </li>
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">🌙</span>
-      <span><strong>Delightful Dinner Experience:</strong> Akami Sushi is the ideal place for a cozy evening meal with friends or family in Lisbon.</span>
-    </li>
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">🏠</span>
-      <span><strong>Convenient Takeaway:</strong> Order online and enjoy restaurant-quality sushi in the comfort of your home.</span>
-    </li>
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">👨‍👩‍👧‍👦</span>
-      <span><strong>For Everyone:</strong> Our menu is suitable for all age groups — from kids to seniors — everyone loves Akami Sushi!</span>
-    </li>
-  </ul>
+      <article class="sig-card rv d1">
+        <img class="bg" src="images/opt/maki.jpg" alt="Maki rolls topped with tobiko roe" loading="lazy">
+        <div class="sig-body">
+          <span class="sig-no">— 02</span>
+          <h3>Maki &amp; Rolls</h3>
+          <p>Hand-rolled maki finished with tobiko, avocado and delicate house sauces.</p>
+          <span class="sig-tag">Hand-Rolled</span>
+        </div>
+      </article>
 
-  <!-- Call to Action Button -->
-  <a href="#menu-gallery" class="inline-block mt-6 px-6 py-3 bg-red-600 text-white text-lg font-semibold rounded-full shadow-lg hover:bg-red-700 transition duration-300">
-    🍱 Explore Our Menu
-  </a>
-</div>
+      <article class="sig-card rv">
+        <img class="bg" src="images/opt/signature-roll.jpg" alt="Signature uramaki rolls with shrimp, avocado and sauce on a black plate" loading="lazy">
+        <div class="sig-body">
+          <span class="sig-no">— 03</span>
+          <h3>Signature Rolls</h3>
+          <p>Our special rolls — shrimp, avocado and house sauce, plated with a flourish.</p>
+          <span class="sig-tag">House Special</span>
+        </div>
+      </article>
 
-</section>
+      <article class="sig-card rv d1">
+        <img class="bg" src="images/opt/poke.jpg" alt="Salmon poke bowl with mango, avocado and spicy mayo" loading="lazy">
+        <div class="sig-body">
+          <span class="sig-no">— 04</span>
+          <h3>Poke Bowls</h3>
+          <p>Salmon poke with mango, avocado and creamy spicy mayonnaise over sushi rice.</p>
+          <span class="sig-tag">Light &amp; Fresh</span>
+        </div>
+      </article>
 
-  <section class="my-10 text-center">
-  <h2 class="text-5xl font-serif mb-4" id="takeawayto">🍱 Order Online</h2>
+      <article class="sig-card wide rv">
+        <img class="bg" src="images/opt/rolls-yaki.jpg" alt="Assorted nigiri and maki sushi platter" loading="lazy">
+        <div class="sig-body">
+          <span class="sig-no">— 05</span>
+          <h3>Nigiri &amp; Platters</h3>
+          <p>Generous platters of nigiri and maki — made to share, presented to impress. Perfect for the table, perfect for takeaway.</p>
+          <span class="sig-tag">To Share</span>
+        </div>
+      </article>
+    </div>
 
-  <!-- Bolt Food: green background -->
-  <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi"
-     target="_blank"
-     class="bg-[#32bb78] hover:bg-[#28a36a] text-white font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     Order on Bolt Food
-  </a>
-
-  <!-- Uber Eats: black background, green text -->
-  <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA"
-     target="_blank"
-     class="bg-black hover:bg-gray-900 text-[#06c167] font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     Order on Uber Eats
-  </a>
-
-  <!-- Glovo: yellow background -->
-  <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/"
-     target="_blank"
-     class="bg-[#fcd300] hover:bg-[#f1c40f] text-black font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     Order on Glovo
-  </a>
-</section>
-
-
-   <section class="my-12">
-  <h2 class="text-5xl font-serif mb-6 text-center">🍣 Gallery</h2>
-  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-
-    <img src="images/WhatsApp Image 2025-04-25 at 03.41.25_0249ca50.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_88649eaf.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_965306ec.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_b43c9f59.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_3881a224.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.27_485e5f2a.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.27_4ed83f85.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.27_0e2b68b3.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.29_7079c717.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
+    <div class="sig-actions rv">
+      <a class="btn btn-red" href="#gallery">View Full Menu <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="#takeaway">Order Takeaway</a>
+      <span class="note">Full menu with photographs in the gallery below — or order delivery via Bolt, Uber Eats &amp; Glovo.</span>
+    </div>
   </div>
 </section>
 
+<!-- ============ DINING EXPERIENCE ============ -->
+<section class="on-cream sec-pad" id="experience">
+  <div class="wrap">
+    <div class="exp-grid">
+      <div class="exp-media rv">
+        <img class="main-img rv-img" src="images/opt/interior-tall.jpg" alt="Akami Sushi dining room with paper lanterns, wooden tables and cherry blossom" loading="lazy">
+        <div class="stat">
+          <span class="n">7</span>
+          <span class="t">Days a week<br>Lunch &amp; dinner</span>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow rv">The Dining Experience</p>
+        <h2 class="rv d1" style="margin:20px 0 8px">More Than a Meal — <em>a Quiet Ritual</em></h2>
+        <ul class="exp-list">
+          <li class="rv">
+            <span class="no">一</span>
+            <div>
+              <h3>Freshness, First</h3>
+              <p>Sushi and sashimi prepared to order with premium ingredients — the foundation of everything we serve.</p>
+            </div>
+          </li>
+          <li class="rv d1">
+            <span class="no">二</span>
+            <div>
+              <h3>Presentation as Art</h3>
+              <p>Each plate is composed with balance and restraint — colour, texture and negative space, in the Japanese tradition.</p>
+            </div>
+          </li>
+          <li class="rv d2">
+            <span class="no">三</span>
+            <div>
+              <h3>Warm, Unhurried Hospitality</h3>
+              <p>A welcoming room for families, friends and first-time sushi lovers alike — for a quick lunch or a long dinner.</p>
+            </div>
+          </li>
+          <li class="rv d3">
+            <span class="no">四</span>
+            <div>
+              <h3>Lunch, Dinner or Takeaway</h3>
+              <p>Dine with us in Lisbon, or enjoy restaurant-quality sushi at home through our delivery partners.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- ============ GALLERY ============ -->
+<section class="on-charcoal sec-pad" id="gallery">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <p class="eyebrow center">Gallery</p>
+      <h2 style="margin-top:20px">Moments from <em>Akami</em></h2>
+      <p class="lead" style="color:rgba(245,240,231,.7)">Plates, details and atmosphere — tap any photograph to view it in full.</p>
+    </div>
 
-     <section class="my-12">
-      <h2 class="text-5xl font-serif mb-6 text-center"id ="menu-gallery">🍣 Our Menu</h2>
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+    <div class="gal-grid" id="galGrid">
+      <figure class="gal-item big rv" tabindex="0" data-cap="Signature platter — Akami Sushi"><img src="images/opt/gallery-06.jpg" alt="Sushi platter served at Akami Sushi" loading="lazy"><figcaption class="cap">Signature Platter</figcaption></figure>
+      <figure class="gal-item rv d1" tabindex="0" data-cap="Fresh sushi, prepared to order"><img src="images/opt/gallery-02.jpg" alt="Fresh sushi dish at Akami Sushi, Lisbon" loading="lazy"><figcaption class="cap">Fresh, Prepared to Order</figcaption></figure>
+      <figure class="gal-item tall rv d2" tabindex="0" data-cap="Sushi detail"><img src="images/opt/gallery-08.jpg" alt="Sushi presentation detail at Akami Sushi" loading="lazy"><figcaption class="cap">Sushi Detail</figcaption></figure>
+      <figure class="gal-item rv d1" tabindex="0" data-cap="From our menu"><img src="images/opt/gallery-03.jpg" alt="Dish from the Akami Sushi menu" loading="lazy"><figcaption class="cap">From Our Menu</figcaption></figure>
+      <figure class="gal-item wide rv" tabindex="0" data-cap="Akami Sushi — Lisbon"><img src="images/opt/gallery-01.jpg" alt="Akami Sushi dish served in Lisbon" loading="lazy"><figcaption class="cap">Akami Sushi · Lisboa</figcaption></figure>
+      <figure class="gal-item tall rv d1" tabindex="0" data-cap="Sushi, plated with care"><img src="images/opt/gallery-10.jpg" alt="Sushi plate at Akami Sushi" loading="lazy"><figcaption class="cap">Plated with Care</figcaption></figure>
+      <figure class="gal-item rv d2" tabindex="0" data-cap="Menu favourite"><img src="images/opt/gallery-04.jpg" alt="Menu dish at Akami Sushi" loading="lazy"><figcaption class="cap">Menu Favourite</figcaption></figure>
+      <figure class="gal-item rv" tabindex="0" data-cap="Japanese flavours, Lisbon soul"><img src="images/opt/gallery-05.jpg" alt="Japanese dish at Akami Sushi Lisbon" loading="lazy"><figcaption class="cap">Lisbon Soul</figcaption></figure>
+      <figure class="gal-item tall rv d1" tabindex="0" data-cap="The craft of sushi"><img src="images/opt/gallery-09.jpg" alt="Sushi craftsmanship at Akami Sushi" loading="lazy"><figcaption class="cap">The Craft</figcaption></figure>
+      <figure class="gal-item wide rv d2" tabindex="0" data-cap="Made to share"><img src="images/opt/gallery-07.jpg" alt="Sharing platter at Akami Sushi" loading="lazy"><figcaption class="cap">Made to Share</figcaption></figure>
+      <figure class="gal-item tall rv" tabindex="0" data-cap="Akami Sushi menu"><img src="images/opt/gallery-11.jpg" alt="Dish from the Akami Sushi menu" loading="lazy"><figcaption class="cap">From the Menu</figcaption></figure>
+      <figure class="gal-item rv d1" tabindex="0" data-cap="Akami Sushi, every day"><img src="images/opt/gallery-12.jpg" alt="Sushi dish at Akami Sushi" loading="lazy"><figcaption class="cap">Every Day at Akami</figcaption></figure>
+    </div>
+    <p class="rv" style="text-align:center;margin-top:34px;font-size:13px;letter-spacing:.14em;color:rgba(245,240,231,.5);text-transform:uppercase">Photographs from our menu &amp; dining room</p>
+  </div>
+</section>
 
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">←</button>
+  <img id="lbImg" src="" alt="">
+  <p class="lb-cap" id="lbCap"></p>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">→</button>
+</div>
 
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.29_6daa514b.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.29_ca1c567c.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.28_f3a285f7.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
-
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.28_c1fff619.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.28_bcf011e7.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.29_88c6e5e6.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
+<!-- ============ OPENING HOURS ============ -->
+<section class="on-dark sec-pad" id="hours">
+  <div class="wrap">
+    <div class="hours-shell rv">
+      <div class="hours-top">
+        <div>
+          <p class="eyebrow">Opening Hours</p>
+          <p class="hours-everyday" style="margin-top:16px">Open Every Day<span class="jp">毎日営業</span></p>
+        </div>
+        <span class="status-pill" id="hoursStatus"><span class="dot" aria-hidden="true"></span><span data-status>Open today · Lunch &amp; Dinner</span></span>
       </div>
 
-     
-     </section>
-<section class="relative bg-cover bg-center bg-fixed py-16 px-6 text-white" style="background-image: url('images/sushiroll.jpeg');">
-  <!-- Dark overlay for text readability -->
-  <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+      <div class="services">
+        <div class="service rv">
+          <p class="s-label">Lunch</p>
+          <p class="s-time">12:00 <span class="dash">—</span> 15:30</p>
+          <p>Midday service, Monday to Sunday. Fresh, light sushi for your pause in the day.</p>
+        </div>
+        <div class="service rv d1">
+          <p class="s-label">Dinner</p>
+          <p class="s-time">19:00 <span class="dash">—</span> 22:30</p>
+          <p>Evening service, Monday to Sunday. Unhurried plates, shared platters, warm hospitality.</p>
+        </div>
+      </div>
 
-  <!-- Content -->
-  <div class="relative z-10 max-w-3xl mx-auto text-center backdrop-blur-sm p-8 rounded-xl border border-white/10 shadow-xl">
-    <h2 class="text-4xl md:text-5xl font-[Playfair Display] mb-4 leading-tight">
-      🍣 Taste the Best Sushi in Lisbon!
-    </h2>
-    <p class="text-lg md:text-xl font-[Inter] mb-6 text-gray-200">
-      Craving fresh, authentic Japanese flavors? Call us now and order your favorite sushi rolls, sashimi, and more — made with love at Akami Sushi.
-    </p>
-    <a href="tel:217160316" class="inline-block bg-red-600 hover:bg-red-700 text-white text-xl font-bold px-8 py-4 rounded-full shadow-md transition duration-300">
-      📞 +351 217 160 316
-    </a>
-    <p class="text-sm mt-4 text-gray-300">Open daily: 11:30–15:30 & 18:30–22:30</p>
+      <ul class="days" id="daysList">
+        <li data-day="1"><span class="d-name">Monday</span><span class="d-times"><b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span><span class="d-open">Open</span></li>
+        <li data-day="2"><span class="d-name">Tuesday</span><span class="d-times"><b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span><span class="d-open">Open</span></li>
+        <li data-day="3"><span class="d-name">Wednesday</span><span class="d-times"><b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span><span class="d-open">Open</span></li>
+        <li data-day="4"><span class="d-name">Thursday</span><span class="d-times"><b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span><span class="d-open">Open</span></li>
+        <li data-day="5"><span class="d-name">Friday</span><span class="d-times"><b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span><span class="d-open">Open</span></li>
+        <li data-day="6"><span class="d-name">Saturday</span><span class="d-times"><b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span><span class="d-open">Open</span></li>
+        <li data-day="0"><span class="d-name">Sunday</span><span class="d-times"><b>12:00 — 15:30</b> · <b>19:00 — 22:30</b></span><span class="d-open">Open</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
-
-   
-<section class="my-12 px-4">
-  <h2 class="text-4xl font-[Playfair Display] text-center mb-6">📍 Find Us</h2>
-  <div class="w-full h-[400px] max-w-5xl mx-auto rounded-lg overflow-hidden shadow-lg">
-  
-
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.168479055289!2d-9.180463799999998!3d38.75983959999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193350a62db15f%3A0x5bda4d8dfce15f51!2sAkami%20Sushi!5e0!3m2!1sen!2spt!4v1751978046351!5m2!1sen!2spt"
-    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
-    referrerpolicy="no-referrer-when-downgrade"></iframe>
-</section>
-    </iframe>
+<!-- ============ RESERVATIONS ============ -->
+<section class="reserve sec-pad" id="reserve">
+  <img class="r-bg" src="images/opt/rolls-yaki.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="r-shade"></div>
+  <div class="wrap">
+    <div class="r-seal rv" aria-hidden="true">赤味<br>寿司</div>
+    <p class="eyebrow center rv">Reservations</p>
+    <h2 class="rv d1" style="margin-top:20px">Your Table <em>Awaits</em></h2>
+    <p class="rv d2">Experience the art of Japanese dining. Reserve your table and join us for an unforgettable meal.</p>
+    <div class="rv d3">
+      <a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer">Reserve Your Table <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+    <p class="r-hours rv d3"><span>Open every day</span><span><b>12:00 — 15:30</b></span><span><b>19:00 — 22:30</b></span></p>
+    <p class="rv d3" style="margin-top:18px;font-size:.94rem;color:rgba(245,240,231,.65)">Prefer to call? <a href="tel:+351217160316" style="color:var(--gold);font-weight:700">+351 217 160 316</a> · or message us on <a href="https://wa.me/351920309613" target="_blank" rel="noopener noreferrer" style="color:var(--gold);font-weight:700">WhatsApp</a></p>
   </div>
 </section>
 
-    
-    <footer class="bg-black text-white py-8 mt-12">
-  <div class="max-w-screen-xl mx-auto px-4 flex flex-col items-center space-y-4">
-    <p class="text-lg font-[Inter]">© 2025 Akami Sushi. All rights reserved.</p>
+<!-- ============ CONTACT ============ -->
+<section class="on-light sec-pad" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow rv">Contact &amp; Location</p>
+        <h2 class="rv d1" style="margin-top:20px">Find Us in <em>Lisbon</em></h2>
+        <ul class="c-list">
+          <li class="rv">
+            <p class="c-label">Address</p>
+            <p class="c-val" style="font-size:1.3rem">R. Conselheiro José Silvestre Ribeiro 8A,<br>Lisbon</p>
+          </li>
+          <li class="rv d1">
+            <p class="c-label">Telephone</p>
+            <p class="c-val"><a href="tel:+351217160316">+351 217 160 316</a></p>
+            <p class="c-sub">Reservations &amp; takeaway orders</p>
+          </li>
+          <li class="rv d2">
+            <p class="c-label">Opening Hours</p>
+            <p class="c-val" style="font-size:1.25rem">Every day — Lunch 12:00–15:30 · Dinner 19:00–22:30</p>
+          </li>
+        </ul>
 
-    <!-- Social & Delivery Links -->
-<div class="flex justify-center items-center gap-6 text-2xl mt-6">
+        <div class="socials rv d2">
+          <a href="https://www.instagram.com/akamisushilisboa" target="_blank" rel="noopener noreferrer" aria-label="Akami Sushi on Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/Akamisushipt" target="_blank" rel="noopener noreferrer" aria-label="Akami Sushi on Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/351920309613" target="_blank" rel="noopener noreferrer" aria-label="Message Akami Sushi on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
 
-  <a href="https://www.instagram.com/akamisushilisboa" target="_blank" title="Instagram" class="hover:text-pink-400">
-    <i class="fab fa-instagram"></i>
-  </a>
+        <div class="delivery-row rv d3" id="takeaway">
+          <p class="d-label">Order Takeaway — Delivery Partners</p>
+          <div class="links">
+            <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi" target="_blank" rel="noopener noreferrer">Bolt Food</a>
+            <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" rel="noopener noreferrer">Uber Eats</a>
+            <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/" target="_blank" rel="noopener noreferrer">Glovo</a>
+          </div>
+        </div>
+      </div>
 
-  <a href="https://www.facebook.com/Akamisushipt" target="_blank" title="Facebook" class="hover:text-blue-400">
-    <i class="fab fa-facebook"></i>
-  </a>
+      <div class="rv d1">
+        <div class="map-frame">
+          <iframe title="Map — Akami Sushi, R. Conselheiro José Silvestre Ribeiro 8A, Lisbon" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.168479055289!2d-9.180463799999998!3d38.75983959999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193350a62db15f%3A0x5bda4d8dfce15f51!2sAkami%20Sushi!5e0!3m2!1sen!2spt!4v1751978046351!5m2!1sen!2spt" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <div class="map-actions">
+          <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&destination=Akami+Sushi+R.+Conselheiro+Jos%C3%A9+Silvestre+Ribeiro+8A+Lisbon" target="_blank" rel="noopener noreferrer">Get Directions <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <a href="https://wa.me/351920309613" target="_blank" title="WhatsApp" class="hover:text-green-400">
-    <i class="fab fa-whatsapp"></i>
-  </a>
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="images/opt/logo-small.png" alt="Akami Sushi logo" width="74" height="74" loading="lazy">
+        <p class="fb-name">AKAMI SUSHI</p>
+        <p>Authentic Japanese cuisine in the heart of Lisbon — fresh sushi, signature rolls and warm hospitality, every day.</p>
+        <div class="foot-social" style="margin-top:22px">
+          <a href="https://www.instagram.com/akamisushilisboa" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/Akamisushipt" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/351920309613" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
 
-  <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" title="Uber Eats" class="hover:text-green-300">
-    <i class="fas fa-utensils"></i>
-  </a>
+      <nav aria-label="Footer navigation">
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#hours">Opening Hours</a></li>
+          <li><a href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer">Book a Table — TheFork</a></li>
+        </ul>
+      </nav>
 
-  <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi" target="_blank" title="Bolt Food" class="hover:text-yellow-400">
-    <i class="fas fa-person-biking"></i> <!-- Delivery person -->
-  </a>
+      <div>
+        <h4>Opening Hours</h4>
+        <ul class="foot-hours" id="footHours">
+          <li data-day="1"><span>Monday</span><span>12:00–15:30 · 19:00–22:30</span></li>
+          <li data-day="2"><span>Tuesday</span><span>12:00–15:30 · 19:00–22:30</span></li>
+          <li data-day="3"><span>Wednesday</span><span>12:00–15:30 · 19:00–22:30</span></li>
+          <li data-day="4"><span>Thursday</span><span>12:00–15:30 · 19:00–22:30</span></li>
+          <li data-day="5"><span>Friday</span><span>12:00–15:30 · 19:00–22:30</span></li>
+          <li data-day="6"><span>Saturday</span><span>12:00–15:30 · 19:00–22:30</span></li>
+          <li data-day="0"><span>Sunday</span><span>12:00–15:30 · 19:00–22:30</span></li>
+        </ul>
+      </div>
 
-  <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/" target="_blank" title="Glovo" class="hover:text-yellow-300">
-    <i class="fas fa-shopping-bag"></i>
-  </a>
+      <div class="foot-contact">
+        <h4>Contact</h4>
+        <p>R. Conselheiro José Silvestre Ribeiro 8A,<br>Lisbon, Portugal</p>
+        <p><a href="tel:+351217160316">+351 217 160 316</a></p>
+        <p><a href="https://wa.me/351920309613" target="_blank" rel="noopener noreferrer">WhatsApp us</a></p>
+        <p style="margin-top:18px"><a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" style="padding:13px 26px">Book a Table</a></p>
+        <p style="margin-top:16px;font-size:.9rem">
+          <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi" target="_blank" rel="noopener noreferrer">Bolt Food</a> ·
+          <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" rel="noopener noreferrer">Uber Eats</a> ·
+          <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/" target="_blank" rel="noopener noreferrer">Glovo</a>
+        </p>
+      </div>
+    </div>
 
-</div>
-
-    
-    <p class="text-sm text-gray-400">R. Conselheiro José Silvestre Ribeiro 8A, Lisbon</p>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Akami Sushi Lisboa. All rights reserved.</span>
+      <span class="jp" style="letter-spacing:.3em" aria-hidden="true">赤味寿司</span>
+      <span>Open every day · 12:00–15:30 &amp; 19:00–22:30</span>
+    </div>
   </div>
 </footer>
 
-  </div>
-<!-- WhatsApp Floating Button -->
-<!-- WhatsApp Button -->
-<a href="https://wa.me/351920309613" target="_blank"
-   class="fixed bottom-5 right-5 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-full shadow-lg z-50 flex items-center space-x-2">
-  <i class="fab fa-whatsapp text-2xl"></i>
-  <span class="hidden md:inline font-medium">WhatsApp</span>
-</a>
+<!-- Mobile sticky reservation -->
+<div class="float-reserve" id="floatReserve">
+  <a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer">Book a Table</a>
+</div>
 
+<script src="script.js" defer></script>
 </body>
 </html>
