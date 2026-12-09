@@ -70,6 +70,14 @@
   </div>
 </header>
 
+<div class="menu-tabs" role="tablist" aria-label="Menu Digital / Menu Original">
+  <div class="wrap">
+    <button class="menu-tab" role="tab" id="tab-digital-btn" aria-selected="true" aria-controls="panel-digital" data-tab="digital"><span data-i18n="tab_digital">Menu Digital</span></button>
+    <button class="menu-tab" role="tab" id="tab-original-btn" aria-selected="false" aria-controls="panel-original" data-tab="original" tabindex="-1"><span data-i18n="tab_original">Menu Original</span></button>
+  </div>
+</div>
+
+<div id="panel-digital" role="tabpanel" aria-labelledby="tab-digital-btn">
 <nav class="menu-cats" aria-label="Categorias do menu"><div class="wrap"><a href="#entradas" data-i18n="cat_starters">Entradas</a><a href="#sashimi" data-i18n="cat_sashimi">Sashimi</a><a href="#nigiri" data-i18n="cat_nigiri">Nigiri</a><a href="#gunkan" data-i18n="cat_gunkan">Gunkan</a><a href="#maki" data-i18n="cat_maki">Maki</a><a href="#temaki" data-i18n="cat_temaki">Temaki</a><a href="#tempura" data-i18n="cat_tempura">Tempuraki</a><a href="#hotrolls" data-i18n="cat_hotrolls">Hot Rolls</a><a href="#poke" data-i18n="cat_poke">Poke</a><a href="#combinados" data-i18n="cat_combo">Combinados</a><a href="#quentes" data-i18n="cat_hot">Pratos Quentes</a></div></nav>
 
 <main class="on-light">
@@ -181,6 +189,76 @@
   </div>
 </section>
 </main>
+</div><!-- /panel-digital -->
+
+<section id="panel-original" role="tabpanel" aria-labelledby="tab-original-btn" hidden>
+  <div class="on-light sec-pad">
+    <div class="wrap orig-wrap">
+      <div class="sec-head center" style="margin-left:auto;margin-right:auto">
+        <p class="eyebrow center" data-i18n="tab_original">Menu Original</p>
+        <h2 style="margin-top:18px" data-i18n="orig_title">O Nosso Menu Original</h2>
+        <p class="lead" data-i18n="orig_lead">As páginas originais do nosso menu, tal como impressas. Toque numa página para a ampliar e ler em detalhe.</p>
+      </div>
+
+      <figure class="orig-page">
+        <button type="button" class="orig-open" data-page-dialog="0" aria-label="Ampliar página 1 — Entradas">
+          <img src="images/opt/menu-p1-entradas.jpg" alt="Página original do menu — Entradas: sopa de miso, salada wakame, carpaccio, tataki, gyoza e ceviches, com preços" loading="lazy" width="1276" height="1790">
+          <span class="orig-zoom" aria-hidden="true">⤢</span>
+        </button>
+        <figcaption><span class="pg-name" data-i18n="pg1">Página 1 · Entradas</span><span class="pg-hint" data-i18n="orig_hint">Toque para ampliar</span></figcaption>
+      </figure>
+
+      <figure class="orig-page">
+        <button type="button" class="orig-open" data-page-dialog="1" aria-label="Ampliar página 2 — Sashimi, Nigiri, Maki, Temaki e Tempura">
+          <img src="images/opt/menu-p2-sashimi.jpg" alt="Página original do menu — Sashimi, Nigiri, Gunkan, Maki, Temaki e Tempuraki, com preços">
+          <span class="orig-zoom" aria-hidden="true">⤢</span>
+        </button>
+        <figcaption><span class="pg-name" data-i18n="pg2">Página 2 · Sashimi &amp; Nigiri</span><span class="pg-hint" data-i18n="orig_hint">Toque para ampliar</span></figcaption>
+      </figure>
+
+      <figure class="orig-page">
+        <button type="button" class="orig-open" data-page-dialog="2" aria-label="Ampliar página 3 — Hot Rolls e Futo Maki">
+          <img src="images/opt/menu-p3-hotrolls.jpg" alt="Página original do menu — Sushi Hot Rolls e Futo Maki, com preços" loading="lazy" width="1200" height="1650">
+          <span class="orig-zoom" aria-hidden="true">⤢</span>
+        </button>
+        <figcaption><span class="pg-name" data-i18n="pg3">Página 3 · Hot Rolls &amp; Futo Maki</span><span class="pg-hint" data-i18n="orig_hint">Toque para ampliar</span></figcaption>
+      </figure>
+
+      <figure class="orig-page">
+        <button type="button" class="orig-open" data-page-dialog="3" aria-label="Ampliar página 4 — Poke Bowl e Combinados">
+          <img src="images/opt/menu-p4-poke.jpg" alt="Página original do menu — Poke Bowl e Mix Platter Sushi Combo, com preços" loading="lazy" width="1276" height="1790">
+          <span class="orig-zoom" aria-hidden="true">⤢</span>
+        </button>
+        <figcaption><span class="pg-name" data-i18n="pg4">Página 4 · Poke &amp; Combinados</span><span class="pg-hint" data-i18n="orig_hint">Toque para ampliar</span></figcaption>
+      </figure>
+
+      <figure class="orig-page">
+        <button type="button" class="orig-open" data-page-dialog="4" aria-label="Ampliar página 5 — Pratos Quentes">
+          <img src="images/opt/menu-p5-quentes.jpg" alt="Página original do menu — Pratos Quentes e Acompanhamentos, com preços" loading="lazy" width="1276" height="1790">
+          <span class="orig-zoom" aria-hidden="true">⤢</span>
+        </button>
+        <figcaption><span class="pg-name" data-i18n="pg5">Página 5 · Pratos Quentes</span><span class="pg-hint" data-i18n="orig_hint">Toque para ampliar</span></figcaption>
+      </figure>
+
+      <div style="text-align:center;margin-top:10px">
+        <button type="button" class="btn btn-dark" id="backToDigital" data-i18n="orig_back_digital">Ver o Menu Digital</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="orig-dialog" id="origDialog" aria-label="Menu original ampliado">
+  <div class="dlg-bar">
+    <span class="dlg-title" id="dlgTitle"></span>
+    <span class="dlg-btns">
+      <button type="button" class="dlg-btn" id="dlgPrev" aria-label="Página anterior">←</button>
+      <button type="button" class="dlg-btn" id="dlgZoom" aria-label="Ampliar / reduzir">⤢</button>
+      <button type="button" class="dlg-btn" id="dlgNext" aria-label="Página seguinte">→</button>
+      <button type="button" class="dlg-btn" id="dlgClose" aria-label="Fechar">✕</button>
+    </span>
+  </div>
+  <div class="dlg-scroll" id="dlgScroll"><img id="dlgImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt=""></div>
+</dialog>
 
 <footer>
   <div class="wrap">
@@ -218,6 +296,7 @@
 
 <script src="consent.js"></script>
 <script src="i18n.js"></script>
+<script src="menu-tabs.js" defer></script>
 <script src="script.js" defer></script>
 </body>
 </html>

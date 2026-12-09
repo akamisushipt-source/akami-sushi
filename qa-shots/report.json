@@ -127,17 +127,17 @@
  "float_bar_clickable": "ok",
  "overflow_small": 0,
  "perf": {
-  "lcp_ms": 1023,
+  "lcp_ms": 1019,
   "cls": 0.03,
-  "domContentLoaded": 506,
-  "load": 1165
+  "domContentLoaded": 577,
+  "load": 1131
  },
  "console_errors": [],
  "page_errors": [],
  "failed_requests": [
-  "consent-accept: https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=1&auid=588020570.1796833394&dt=Akami%20Sushi%20Lisboa%20%E2%80%94%20A%20Arte%20da%20Cozi (net::ERR_ABORTED)",
-  "consent-accept: https://ad.doubleclick.net/ccm/s/collect?auid=588020570.1796833394&gtm=45be6c71z8e_AW-1009915336za208xecxf1&fmt=8 (net::ERR_ABORTED)",
-  "consent-accept: https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=1&auid=588020570.1796833394&dt=Akami%20Sushi%20Lisboa%20%E2%80%94%20A%20Arte%20da%20Coz (net::ERR_ABORTED)",
+  "consent-accept: https://ad.doubleclick.net/ccm/s/collect?auid=340835707.1796833676&gtm=45be6c71z8e_AW-1009915336za208xecxf1&fmt=8 (net::ERR_ABORTED)",
+  "consent-accept: https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=1&auid=340835707.1796833676&dt=Akami%20Sushi%20Lisboa%20%E2%80%94%20A%20Arte%20da%20Coz (net::ERR_ABORTED)",
+  "consent-accept: https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=1&auid=340835707.1796833676&dt=Akami%20Sushi%20Lisboa%20%E2%80%94%20A%20Arte%20da%20Coz (net::ERR_ABORTED)",
   "consent-reject: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.168479055289!2d-9.180463799999998!3d38.75983959999999!2m3!1f0!2f0!3f0!3m2!1i1024! (net::ERR_ABORTED)"
  ],
  "http_errors": []
