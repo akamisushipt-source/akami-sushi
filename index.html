@@ -186,6 +186,9 @@
       transform: translateY(-8px);
     }
   }
+  .lang-switch { position:absolute; top:1rem; right:1rem; z-index:30; display:flex; gap:.35rem; background:rgba(0,0,0,.55); padding:.35rem; border-radius:999px; }
+  .lang-switch button { color:#fff; padding:.35rem .75rem; border-radius:999px; font-weight:700; }
+  .lang-switch button[aria-pressed="true"] { background:#B91C1C; }
 </style>
 
 </head>
@@ -216,6 +219,10 @@
 
   <!-- Dark Overlay -->
   <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
+  <div class="lang-switch" role="group" aria-label="Language / Idioma">
+    <button type="button" data-lang-switch="pt" aria-pressed="true">PT</button>
+    <button type="button" data-lang-switch="en" aria-pressed="false">EN</button>
+  </div>
 
   <!-- Centered Logo, Title & Language -->
   <div class="relative z-20 flex flex-col items-center justify-center text-center h-full text-white px-4">
@@ -226,14 +233,14 @@
     <h1 class="text-4xl md:text-6xl font-serif tracking-wide mb-2">Akami Sushi</h1>
 
     <!-- Subtitle (optional) -->
-    <p class="text-lg md:text-xl text-gray-200 mb-6">Sushi fresco em Telheiras • Sem glúten • Vegan • Rodízio</p>
-    <p class="text-lg md:text-xl text-gray-200 mb-6">Almoço • Jantar • <a href="#takeawayto">Takeaway e entrega</a><br><span class="text-base md:text-lg">Todos os dias: 12:00–15:30 | 19:00–22:30</span></p>
+    <p class="text-lg md:text-xl text-gray-200 mb-6" data-pt="Sushi fresco em Telheiras • Sem glúten • Vegan • Rodízio" data-en="Fresh sushi in Telheiras • Gluten-free • Vegan • All-you-can-eat">Sushi fresco em Telheiras • Sem glúten • Vegan • Rodízio</p>
+    <p class="text-lg md:text-xl text-gray-200 mb-6" data-pt="Almoço • Jantar • &lt;a href=&quot;#takeawayto&quot;&gt;Takeaway e entrega&lt;/a&gt;&lt;br&gt;&lt;span class=&quot;text-base md:text-lg&quot;&gt;Todos os dias: 12:00–15:30 | 19:00–22:30&lt;/span&gt;" data-en="Lunch • Dinner • &lt;a href=&quot;#takeawayto&quot;&gt;Takeaway and delivery&lt;/a&gt;&lt;br&gt;&lt;span class=&quot;text-base md:text-lg&quot;&gt;Open every day: 12:00–15:30 | 19:00–22:30&lt;/span&gt;">Almoço • Jantar • <a href="#takeawayto">Takeaway e entrega</a><br><span class="text-base md:text-lg">Todos os dias: 12:00–15:30 | 19:00–22:30</span></p>
      <p class="text-lg md:text-xl text-gray-200 mb-6 flex flex-col md:flex-row gap-4 items-center justify-center">
-  Reservas e takeaway:
+  <span data-pt="Reservas e takeaway:" data-en="Reservations and takeaway:">Reservas e takeaway:</span>
   <a href="tel:+351217160316" class="flex items-center gap-2 hover:text-gray-300 transition">
     <i class="fas fa-phone text-white"></i>
     <span class="text-white">+351 217 160 316</span>
-  </a> Or
+  </a> <span data-pt="ou" data-en="or">ou</span>
   <a href="https://wa.me/351920309613" target="_blank" class="flex items-center gap-2 hover:text-gray-300 transition">
     <i class="fab fa-whatsapp text-white"></i>
     <span class="text-white">WhatsApp 920 309 613</span>
@@ -259,20 +266,19 @@
   <div class="absolute inset-0 flex items-center justify-center text-white text-center px-4">
     <div>
       <h1 class="text-5xl font-[Playfair Display] drop-shadow-lg">Akami Sushi</h1>
-      <p class="text-xl font-[Inter] mt-2 drop-shadow">Sushi sem glúten, preparado com cuidado em Telheiras</p>
+      <p class="text-xl font-[Inter] mt-2 drop-shadow" data-pt="Sushi sem glúten, preparado com cuidado em Telheiras" data-en="Gluten-free sushi, prepared with care in Telheiras">Sushi sem glúten, preparado com cuidado em Telheiras</p>
     </div>
   </div>
 </section>
 
     <section class="my-16 text-center">
-      <h2 class="text-5xl font-serif mb-6">🍣 Sobre nós</h2>
-      <p class="text-xl leading-relaxed max-w-3xl mx-auto fade-in">
+      <h2 class="text-5xl font-serif mb-6" data-pt="🍣 Sobre nós" data-en="🍣 About us">🍣 Sobre nós</h2>
+      <p class="text-xl leading-relaxed max-w-3xl mx-auto fade-in" data-pt="Bem-vindo ao &lt;strong&gt;Akami Sushi Lisboa&lt;/strong&gt;, o seu restaurante japonês em &lt;strong&gt;Telheiras&lt;/strong&gt;. Servimos sushi fresco, sashimi, combinados, rodízio, poke e pratos quentes, com opções vegetarianas e vegan e um atendimento próximo e familiar." data-en="Welcome to &lt;strong&gt;Akami Sushi Lisboa&lt;/strong&gt;, your Japanese restaurant in &lt;strong&gt;Telheiras&lt;/strong&gt;. We serve fresh sushi, sashimi, sharing combinations, all-you-can-eat rodízio, poke and hot dishes, with vegetarian and vegan options and warm, family-friendly service.">
         Bem-vindo ao <strong>Akami Sushi Lisboa</strong>, o seu restaurante japonês em <strong>Telheiras</strong>. Servimos sushi fresco, sashimi, combinados, rodízio, poke e pratos quentes, com opções vegetarianas e vegan e um atendimento próximo e familiar.
       </p>
       <div class="max-w-3xl mx-auto mt-8 rounded-2xl bg-red-50 border border-red-100 p-6 text-left">
-        <h3 class="text-2xl font-semibold mb-3">🌾 Opções sem glúten preparadas com cuidado</h3>
-        <p class="text-lg leading-relaxed">Levamos os pedidos sem glúten muito a sério. Informe-nos da sua condição e preparamos o seu pedido separadamente, com molho de soja sem glúten disponível. Não somos uma cozinha exclusivamente sem glúten, por isso fale sempre connosco sobre alergias, intolerâncias ou doença celíaca.</p>
-        <p class="text-base text-gray-600 mt-3">Gluten-free sushi, prepared with care in Telheiras. Please tell us about your allergy or coeliac condition and we will prepare your order separately.</p>
+        <h3 class="text-2xl font-semibold mb-3" data-pt="🌾 Opções sem glúten preparadas com cuidado" data-en="🌾 Gluten-free options prepared with care">🌾 Opções sem glúten preparadas com cuidado</h3>
+        <p class="text-lg leading-relaxed" data-pt="Levamos os pedidos sem glúten muito a sério. Informe-nos da sua condição e preparamos o seu pedido separadamente, com molho de soja sem glúten disponível. Não somos uma cozinha exclusivamente sem glúten, por isso fale sempre connosco sobre alergias, intolerâncias ou doença celíaca." data-en="We take gluten-free orders very seriously. Tell us about your condition and we will prepare your order separately, with gluten-free soy sauce available. We are not a dedicated gluten-free kitchen, so please always talk to us about allergies, intolerances or coeliac disease.">Levamos os pedidos sem glúten muito a sério. Informe-nos da sua condição e preparamos o seu pedido separadamente, com molho de soja sem glúten disponível. Não somos uma cozinha exclusivamente sem glúten, por isso fale sempre connosco sobre alergias, intolerâncias ou doença celíaca.</p>
       </div>
     </section>
 <section class="bg-white py-16 px-6 md:px-12">
@@ -288,71 +294,71 @@
 
     <!-- Text Content -->
   <div class="w-full md:w-1/2 text-gray-800">
-  <h2 class="text-3xl font-bold mb-4">Coma connosco em Telheiras</h2>
-  <p class="mb-4 text-lg">
+  <h2 class="text-3xl font-bold mb-4" data-pt="Coma connosco em Telheiras" data-en="Dine with us in Telheiras">Coma connosco em Telheiras</h2>
+  <p class="mb-4 text-lg" data-pt="No &lt;strong&gt;Akami Sushi&lt;/strong&gt; encontra sushi e sashimi frescos, combinados para partilhar, &lt;strong&gt;rodízio&lt;/strong&gt;, poke, entradas e pratos quentes. Também temos opções &lt;strong&gt;sem glúten&lt;/strong&gt;, vegetarianas e vegan." data-en="At &lt;strong&gt;Akami Sushi&lt;/strong&gt; you will find fresh sushi and sashimi, sharing combinations, &lt;strong&gt;all-you-can-eat rodízio&lt;/strong&gt;, poke, starters and hot dishes. We also have &lt;strong&gt;gluten-free&lt;/strong&gt;, vegetarian and vegan options.">
     No <strong>Akami Sushi</strong> encontra sushi e sashimi frescos, combinados para partilhar, <strong>rodízio</strong>, poke, entradas e pratos quentes. Também temos opções <strong>sem glúten</strong>, vegetarianas e vegan.
   </p>
-  <p class="text-lg">
+  <p class="text-lg" data-pt="Um espaço calmo e acolhedor para almoços, jantares em família, aniversários e refeições com amigos, em Telheiras/Carnide." data-en="A calm, welcoming space for lunch, family dinners, birthdays and meals with friends in Telheiras/Carnide.">
     Um espaço calmo e acolhedor para almoços, jantares em família, aniversários e refeições com amigos, em Telheiras/Carnide.
   </p>
 
   <!-- New Block: Lunch, Dinner, Takeaway -->
-  <h3 class="text-2xl font-semibold mt-8 mb-4">🍽️ Almoço, jantar ou takeaway</h3>
+  <h3 class="text-2xl font-semibold mt-8 mb-4" data-pt="🍽️ Almoço, jantar ou takeaway" data-en="🍽️ Lunch, dinner or takeaway">🍽️ Almoço, jantar ou takeaway</h3>
   <ul class="space-y-4 text-left text-gray-700">
     <li class="flex items-start gap-3">
       <span class="text-red-500 text-xl">🍱</span>
-      <span><strong>Almoço:</strong> sushi fresco e leve, todos os dias das 12:00 às 15:30.</span>
+      <span data-pt="&lt;strong&gt;Almoço:&lt;/strong&gt; sushi fresco e leve, todos os dias das 12:00 às 15:30." data-en="&lt;strong&gt;Lunch:&lt;/strong&gt; fresh, light sushi every day from 12:00 to 15:30."><strong>Almoço:</strong> sushi fresco e leve, todos os dias das 12:00 às 15:30.</span>
     </li>
     <li class="flex items-start gap-3">
       <span class="text-red-500 text-xl">🌙</span>
-      <span><strong>Jantar:</strong> combinados, rodízio e pratos quentes, todos os dias das 19:00 às 22:30.</span>
+      <span data-pt="&lt;strong&gt;Jantar:&lt;/strong&gt; combinados, rodízio e pratos quentes, todos os dias das 19:00 às 22:30." data-en="&lt;strong&gt;Dinner:&lt;/strong&gt; combinations, all-you-can-eat rodízio and hot dishes every day from 19:00 to 22:30."><strong>Jantar:</strong> combinados, rodízio e pratos quentes, todos os dias das 19:00 às 22:30.</span>
     </li>
     <li class="flex items-start gap-3">
       <span class="text-red-500 text-xl">🏠</span>
-      <span><strong>Takeaway e entrega:</strong> peça por telefone, WhatsApp ou nas plataformas de entrega.</span>
+      <span data-pt="&lt;strong&gt;Takeaway e entrega:&lt;/strong&gt; peça por telefone, WhatsApp ou nas plataformas de entrega." data-en="&lt;strong&gt;Takeaway and delivery:&lt;/strong&gt; order by phone, WhatsApp or delivery platforms."><strong>Takeaway e entrega:</strong> peça por telefone, WhatsApp ou nas plataformas de entrega.</span>
     </li>
     <li class="flex items-start gap-3">
       <span class="text-red-500 text-xl">👨‍👩‍👧‍👦</span>
-      <span><strong>Para todos:</strong> famílias, crianças e clientes sem glúten, vegetarianos ou vegan são bem-vindos.</span>
+      <span data-pt="&lt;strong&gt;Para todos:&lt;/strong&gt; famílias, crianças e clientes sem glúten, vegetarianos ou vegan são bem-vindos." data-en="&lt;strong&gt;For everyone:&lt;/strong&gt; families, children and gluten-free, vegetarian or vegan customers are welcome."><strong>Para todos:</strong> famílias, crianças e clientes sem glúten, vegetarianos ou vegan são bem-vindos.</span>
     </li>
   </ul>
 
   <!-- Call to Action Button -->
   <a href="#menu-gallery" class="inline-block mt-6 px-6 py-3 bg-red-600 text-white text-lg font-semibold rounded-full shadow-lg hover:bg-red-700 transition duration-300">
-    🍱 Ver o menu
+    <span data-pt="🍱 Ver o menu" data-en="🍱 View the menu">🍱 Ver o menu</span>
   </a>
 </div>
 
 </section>
 
   <section class="my-10 text-center">
-  <h2 class="text-5xl font-serif mb-4" id="takeawayto">🍱 Pedir online</h2>
+  <h2 class="text-5xl font-serif mb-4" id="takeawayto" data-pt="🍱 Pedir online" data-en="🍱 Order online">🍱 Pedir online</h2>
 
   <!-- Bolt Food: green background -->
   <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi"
      target="_blank"
      class="bg-[#32bb78] hover:bg-[#28a36a] text-white font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     Pedir no Bolt Food
+     <span data-pt="Pedir no Bolt Food" data-en="Order on Bolt Food">Pedir no Bolt Food</span>
   </a>
 
   <!-- Uber Eats: black background, green text -->
   <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA"
      target="_blank"
      class="bg-black hover:bg-gray-900 text-[#06c167] font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     Pedir no Uber Eats
+     <span data-pt="Pedir no Uber Eats" data-en="Order on Uber Eats">Pedir no Uber Eats</span>
   </a>
 
   <!-- Glovo: yellow background -->
   <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/"
      target="_blank"
      class="bg-[#fcd300] hover:bg-[#f1c40f] text-black font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     Pedir na Glovo
+     <span data-pt="Pedir na Glovo" data-en="Order on Glovo">Pedir na Glovo</span>
   </a>
 </section>
 
 
    <section class="my-12">
-  <h2 class="text-5xl font-serif mb-6 text-center">🍣 Galeria</h2>
+  <h2 class="text-5xl font-serif mb-6 text-center" data-pt="🍣 Galeria" data-en="🍣 Gallery">🍣 Galeria</h2>
   <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
 
     <img src="images/WhatsApp Image 2025-04-25 at 03.41.25_0249ca50.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
@@ -371,7 +377,7 @@
 
 
      <section class="my-12">
-      <h2 class="text-5xl font-serif mb-6 text-center"id ="menu-gallery">🍣 O nosso menu</h2>
+      <h2 class="text-5xl font-serif mb-6 text-center" id="menu-gallery" data-pt="🍣 O nosso menu" data-en="🍣 Our menu">🍣 O nosso menu</h2>
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
 
 
@@ -395,27 +401,27 @@
 
   <!-- Content -->
   <div class="relative z-10 max-w-3xl mx-auto text-center backdrop-blur-sm p-8 rounded-xl border border-white/10 shadow-xl">
-    <h2 class="text-4xl md:text-5xl font-[Playfair Display] mb-4 leading-tight">
+    <h2 class="text-4xl md:text-5xl font-[Playfair Display] mb-4 leading-tight" data-pt="🍣 Sushi fresco em Telheiras" data-en="🍣 Fresh sushi in Telheiras">
       🍣 Sushi fresco em Telheiras
     </h2>
-    <p class="text-lg md:text-xl font-[Inter] mb-6 text-gray-200">
+    <p class="text-lg md:text-xl font-[Inter] mb-6 text-gray-200" data-pt="Reserve a sua mesa ou peça takeaway: sushi, sashimi, combinados, rodízio, poke e opções sem glúten preparadas com cuidado." data-en="Book a table or order takeaway: sushi, sashimi, combinations, all-you-can-eat rodízio, poke and gluten-free options prepared with care.">
       Reserve a sua mesa ou peça takeaway: sushi, sashimi, combinados, rodízio, poke e opções sem glúten preparadas com cuidado.
     </p>
     <a href="tel:217160316" class="inline-block bg-red-600 hover:bg-red-700 text-white text-xl font-bold px-8 py-4 rounded-full shadow-md transition duration-300">
       📞 +351 217 160 316
     </a>
-    <p class="text-sm mt-4 text-gray-300">Aberto todos os dias: 12:00–15:30 &amp; 19:00–22:30<br>R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras)</p>
+    <p class="text-sm mt-4 text-gray-300" data-pt="Aberto todos os dias: 12:00–15:30 &amp;amp; 19:00–22:30&lt;br&gt;R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras)" data-en="Open every day: 12:00–15:30 &amp;amp; 19:00–22:30&lt;br&gt;R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisbon (Telheiras)">Aberto todos os dias: 12:00–15:30 &amp; 19:00–22:30<br>R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras)</p>
   </div>
 </section>
 
 
    
 <section class="my-12 px-4">
-  <h2 class="text-4xl font-[Playfair Display] text-center mb-6">📍 Como chegar</h2>
+  <h2 class="text-4xl font-[Playfair Display] text-center mb-6" data-pt="📍 Como chegar" data-en="📍 Find us">📍 Como chegar</h2>
   <div class="max-w-3xl mx-auto text-center text-lg mb-6 space-y-2">
     <p><strong>Akami Sushi Lisboa</strong><br>R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa<br>Telheiras / Carnide</p>
-    <p><strong>Horário:</strong> todos os dias, 12:00–15:30 e 19:00–22:30</p>
-    <p><strong>Reservas e takeaway:</strong> <a class="text-red-700 font-semibold" href="tel:+351217160316">217 160 316</a> · <a class="text-red-700 font-semibold" href="https://wa.me/351920309613" target="_blank" rel="noopener">WhatsApp 920 309 613</a></p>
+    <p data-pt="&lt;strong&gt;Horário:&lt;/strong&gt; todos os dias, 12:00–15:30 e 19:00–22:30" data-en="&lt;strong&gt;Opening hours:&lt;/strong&gt; every day, 12:00–15:30 and 19:00–22:30"><strong>Horário:</strong> todos os dias, 12:00–15:30 e 19:00–22:30</p>
+    <p data-pt="&lt;strong&gt;Reservas e takeaway:&lt;/strong&gt; &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;tel:+351217160316&quot;&gt;217 160 316&lt;/a&gt; · &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;https://wa.me/351920309613&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;WhatsApp 920 309 613&lt;/a&gt;" data-en="&lt;strong&gt;Reservations and takeaway:&lt;/strong&gt; &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;tel:+351217160316&quot;&gt;217 160 316&lt;/a&gt; · &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;https://wa.me/351920309613&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;WhatsApp 920 309 613&lt;/a&gt;"><strong>Reservas e takeaway:</strong> <a class="text-red-700 font-semibold" href="tel:+351217160316">217 160 316</a> · <a class="text-red-700 font-semibold" href="https://wa.me/351920309613" target="_blank" rel="noopener">WhatsApp 920 309 613</a></p>
   </div>
   <div class="w-full h-[400px] max-w-5xl mx-auto rounded-lg overflow-hidden shadow-lg">
     <iframe title="Mapa do Akami Sushi Lisboa em Telheiras" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.168479055289!2d-9.180463799999998!3d38.75983959999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193350a62db15f%3A0x5bda4d8dfce15f51!2sAkami%20Sushi!5e0!3m2!1spt!2spt!4v1751978046351!5m2!1spt!2spt"
@@ -426,7 +432,7 @@
 
     <footer class="bg-black text-white py-8 mt-12">
   <div class="max-w-screen-xl mx-auto px-4 flex flex-col items-center space-y-4">
-    <p class="text-lg font-[Inter]">© 2026 Akami Sushi Lisboa. Todos os direitos reservados.</p>
+    <p class="text-lg font-[Inter]" data-pt="© 2026 Akami Sushi Lisboa. Todos os direitos reservados." data-en="© 2026 Akami Sushi Lisboa. All rights reserved.">© 2026 Akami Sushi Lisboa. Todos os direitos reservados.</p>
 
     <!-- Social & Delivery Links -->
 <div class="flex justify-center items-center gap-6 text-2xl mt-6">
@@ -458,7 +464,7 @@
 </div>
 
     
-    <p class="text-sm text-gray-400">R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras) · Todos os dias 12:00–15:30 e 19:00–22:30</p>
+    <p class="text-sm text-gray-400" data-pt="R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras) · Todos os dias 12:00–15:30 e 19:00–22:30" data-en="R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisbon (Telheiras) · Every day 12:00–15:30 and 19:00–22:30">R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras) · Todos os dias 12:00–15:30 e 19:00–22:30</p>
   </div>
 </footer>
 
@@ -468,8 +474,40 @@
 <a href="https://wa.me/351920309613" target="_blank"
    class="fixed bottom-5 right-5 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-full shadow-lg z-50 flex items-center space-x-2">
   <i class="fab fa-whatsapp text-2xl"></i>
-  <span class="hidden md:inline font-medium">Reservar no WhatsApp</span>
+  <span class="hidden md:inline font-medium" data-pt="Reservar no WhatsApp" data-en="Book on WhatsApp">Reservar no WhatsApp</span>
 </a>
 
+<script>
+  (function () {
+    var titles = {
+      pt: 'Akami Sushi Lisboa | Sushi sem glúten em Telheiras',
+      en: 'Akami Sushi Lisboa | Gluten-free sushi in Telheiras'
+    };
+    var descriptions = {
+      pt: 'Akami Sushi Lisboa, em Telheiras: sushi fresco, opções sem glúten preparadas com cuidado, pratos vegan, rodízio, combinados, poke e pratos quentes. Aberto todos os dias 12:00–15:30 e 19:00–22:30.',
+      en: 'Akami Sushi Lisboa in Telheiras: fresh sushi, gluten-free options prepared with care, vegan dishes, all-you-can-eat rodízio, combinations, poke and hot dishes. Open every day 12:00–15:30 and 19:00–22:30.'
+    };
+    function setLanguage(lang) {
+      if (lang !== 'en') lang = 'pt';
+      document.documentElement.lang = lang;
+      document.title = titles[lang];
+      var meta = document.querySelector('meta[name="description"]');
+      if (meta) meta.setAttribute('content', descriptions[lang]);
+      document.querySelectorAll('[data-pt][data-en]').forEach(function (el) {
+        el.innerHTML = el.getAttribute('data-' + lang);
+      });
+      document.querySelectorAll('[data-lang-switch]').forEach(function (button) {
+        button.setAttribute('aria-pressed', button.getAttribute('data-lang-switch') === lang ? 'true' : 'false');
+      });
+      try { localStorage.setItem('akami-language', lang); } catch (e) {}
+    }
+    document.querySelectorAll('[data-lang-switch]').forEach(function (button) {
+      button.addEventListener('click', function () { setLanguage(button.getAttribute('data-lang-switch')); });
+    });
+    var saved = null;
+    try { saved = localStorage.getItem('akami-language'); } catch (e) {}
+    setLanguage(saved || 'pt');
+  })();
+</script>
 </body>
 </html>
