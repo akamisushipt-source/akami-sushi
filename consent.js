@@ -105,6 +105,7 @@
 
   var existing = read();
   if (existing) {
+    banner.hidden = true;
     apply(existing);
   } else {
     show();

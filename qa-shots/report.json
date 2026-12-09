@@ -1,0 +1,150 @@
+{
+ "title": "Akami Sushi Lisboa — A Arte da Cozinha Japonesa",
+ "lang": "pt-PT",
+ "h1": "A Arte da Cozinha Japonesa",
+ "images_total": 24,
+ "broken_images": [
+  {
+   "src": "http://127.0.0.1:8124/images/opt/extra-sashimi-ice.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Sashimi fresco sobre gelo no Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/interior-tall.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Sala de jantar do Akami Sushi com lanternas de papel, mesas "
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/gallery-06.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Travessa de assinatura do Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/gallery-02.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Sashimi de salmão fresco no Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/extra-sashimi-ice.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Sashimi sobre gelo no Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/gallery-03.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Maki de salmão no Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/extra-salmon-uramaki.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Uramaki de salmão e abacate"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/gallery-05.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Nigiri de atum no Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/gallery-04.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Nigiri de camarão no Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/gallery-07.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Poke bowl de salmão com manga e abacate"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/extra-salmon-nigiri.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Nigiri de salmão no Akami Sushi"
+  },
+  {
+   "src": "http://127.0.0.1:8124/images/opt/extra-tuna-tobiko.jpg",
+   "nat": 0,
+   "complete": false,
+   "alt": "Uramaki de atum e abacate com tobiko"
+  },
+  {
+   "src": "http://127.0.0.1:8124/",
+   "nat": 0,
+   "complete": true,
+   "alt": ""
+  }
+ ],
+ "hero_current_src": "http://127.0.0.1:8124/images/opt/hero-platter.webp",
+ "links_total": 61,
+ "empty_href": [],
+ "bad_anchors": [],
+ "fork_url": "https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856",
+ "fork_title": "thefork.com",
+ "platform_hrefs": [
+  "https://food.bolt.eu/pt-pt/386-lisbon/p/144578-akami-sushi/",
+  "https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA",
+  "https://glovoapp.com/pt/pt/lisboa/stores/akami-sushi-poke-lis"
+ ],
+ "contact_links": [
+  "tel:+351217160316",
+  "tel:+351217160316",
+  "tel:+351217160316",
+  "https://wa.me/351920309613",
+  "tel:+351217160316",
+  "https://wa.me/351920309613",
+  "https://www.google.com/maps/dir/?api=1&destination=Akami+Sushi+R.+Conselheiro+Jos%C3%A9+Silvestre+Ribeiro+8A+1600-431+Lisbon",
+  "https://wa.me/351920309613",
+  "tel:+351217160316",
+  "https://wa.me/351920309613"
+ ],
+ "lightbox_open": true,
+ "lightbox_closed_esc": true,
+ "focus_restored": true,
+ "menu_items": 75,
+ "menu_cat_nav": 11,
+ "menu_lang_en": "en | Menu — Akami Sushi Lisbon",
+ "consent_visible_fresh": true,
+ "ga_before_consent": false,
+ "ga_after_accept": true,
+ "banner_hidden_after_accept_reload": true,
+ "ga_after_accept_reload": true,
+ "banner_hidden_after_reject_reload": true,
+ "ga_after_reject_reload": false,
+ "consent_reopen_footer": true,
+ "overflow_laptop": 0,
+ "overflow_tablet": 0,
+ "overflow_mobile": 0,
+ "mobile_menu_open": true,
+ "mobile_menu_order_link": "#order",
+ "mobile_menu_closed_after_click": true,
+ "float_bar_btns": [
+  "Reservar Mesa|https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856",
+  "Pedir Comida|#order"
+ ],
+ "float_bar_clickable": "ok",
+ "overflow_small": 0,
+ "perf": {
+  "lcp_ms": 956,
+  "cls": 0.032,
+  "domContentLoaded": 459,
+  "load": 710
+ },
+ "console_errors": [],
+ "page_errors": [],
+ "failed_requests": [
+  "consent-accept: https://ad.doubleclick.net/ccm/s/collect?auid=1915096136.1796833236&gtm=45be6c71z8e_AW-1009915336za208xecxf1&fmt=8 (net::ERR_ABORTED)",
+  "consent-accept: https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=1&auid=1915096136.1796833236&dt=Akami%20Sushi%20Lisboa%20%E2%80%94%20A%20Arte%20da%20Co (net::ERR_ABORTED)",
+  "consent-accept: https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=1&auid=1915096136.1796833236&dt=Akami%20Sushi%20Lisboa%20%E2%80%94%20A%20Arte%20da%20Co (net::ERR_ABORTED)",
+  "consent-reject: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.168479055289!2d-9.180463799999998!3d38.75983959999999!2m3!1f0!2f0!3f0!3m2!1i1024! (net::ERR_ABORTED)"
+ ],
+ "http_errors": []
+}
