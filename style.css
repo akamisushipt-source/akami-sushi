@@ -537,6 +537,61 @@ main .menu-sec:nth-of-type(even){background:var(--cream)}
 .policy .pol-back{color:var(--red);font-weight:700;display:inline-block;margin-bottom:26px}
 .policy .pol-updated{margin-top:40px;font-size:.9rem}
 
+/* ---------- Order Online ---------- */
+.btn-order{border-color:var(--gold);color:var(--gold);background:rgba(11,11,11,.25)}
+.btn-order:hover{background:var(--gold);color:var(--black)}
+.btn-order-solid{background:var(--ivory);color:var(--black);border-color:var(--ivory)}
+.btn-order-solid:hover{background:var(--cream)}
+.nav-cta.btn-order{padding:13px 24px}
+.order-sec{background:linear-gradient(180deg,var(--black),var(--charcoal) 55%,var(--black));color:var(--ivory);overflow:hidden}
+.order-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(36px,6vw,96px);align-items:center}
+.order-media{position:relative}
+.order-media img{width:100%;height:clamp(380px,50vw,600px);object-fit:cover}
+.order-jp{
+  position:absolute;right:18px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;
+  font-family:var(--jp);letter-spacing:.55em;font-size:13px;color:rgba(245,240,231,.85);
+  background:rgba(11,11,11,.45);padding:16px 8px;backdrop-filter:blur(4px);
+}
+.platforms{display:flex;flex-direction:column;gap:14px;margin-top:36px}
+.platform-btn{
+  display:flex;align-items:center;gap:20px;padding:20px 26px;position:relative;
+  border:1px solid var(--line-dark);background:rgba(245,240,231,.03);
+  transition:transform .35s var(--ease),border-color .35s var(--ease),background .35s var(--ease);
+}
+.platform-btn::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold);transition:width .35s var(--ease)}
+.platform-btn:hover{transform:translateX(6px);border-color:rgba(245,240,231,.4);background:rgba(245,240,231,.07)}
+.platform-btn:hover::before{width:7px}
+.platform-btn .p-logo{width:52px;height:52px;flex:0 0 52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px}
+.platform-btn .p-text{flex:1;display:flex;flex-direction:column}
+.platform-btn .p-text strong{font-family:var(--serif);font-size:1.5rem;font-weight:600;letter-spacing:.03em;line-height:1.15}
+.platform-btn .p-text small{font-size:.82rem;color:rgba(245,240,231,.65);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.platform-btn .p-arrow{font-size:1.3rem;color:var(--gold);transition:transform .35s var(--ease)}
+.platform-btn:hover .p-arrow{transform:translate(3px,-3px)}
+.platform-btn.bolt::before{background:#2FBF71}
+.platform-btn.bolt .p-logo{background:#2FBF71;color:#06351D}
+.platform-btn.uber::before{background:#06C167}
+.platform-btn.uber .p-logo{background:#000;color:#06C167;border:1px solid rgba(6,193,103,.55)}
+.platform-btn.glovo::before{background:#FFC244}
+.platform-btn.glovo .p-logo{background:#FFC244;color:#4A3200}
+.order-note{margin-top:22px;font-size:.92rem;color:rgba(245,240,231,.6)}
+.order-note a{color:var(--gold);font-weight:700}
+@media (max-width:900px){
+  .order-grid{grid-template-columns:1fr}
+  .order-media img{height:clamp(260px,62vw,400px)}
+}
+/* mobile action bar: two actions */
+.float-reserve{display:none;gap:10px}
+.float-reserve .btn{flex:1;padding:16px 10px}
+@media (max-width:640px){
+  .float-reserve{display:flex}
+  .float-reserve .btn{width:auto}
+}
+@media (max-width:1240px) and (min-width:1025px){
+  .nav-links{gap:18px}
+  .nav-links a.nl{font-size:11px;letter-spacing:.18em}
+  .nav-cta{padding:12px 16px!important;font-size:11px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}

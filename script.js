@@ -224,8 +224,10 @@
       floatReserve.style.visibility = hide ? "hidden" : "visible";
       floatReserve.style.opacity = hide ? "0" : "1";
     }, { threshold: 0.15 });
-    io2.observe(document.getElementById("reserve"));
-    io2.observe(document.querySelector("footer"));
+    var resSec = document.getElementById("reserve");
+    if (resSec) io2.observe(resSec);
+    var foot = document.querySelector("footer");
+    if (foot) io2.observe(foot);
   }
 
   /* ---------- Year ---------- */

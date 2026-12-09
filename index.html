@@ -96,6 +96,7 @@
         <button type="button" data-lang-btn="pt" aria-pressed="true">PT</button><span aria-hidden="true">/</span><button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
       </li>
       <li><a class="btn btn-red nav-cta" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" data-i18n="book_table">Reservar Mesa</a></li>
+      <li><a class="btn btn-order nav-cta" href="#order" data-i18n="nav_order">Pedir Online</a></li>
     </ul>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
@@ -112,6 +113,7 @@
   <div class="lang-switch mm-lang" role="group" aria-label="Idioma / Language">
     <button type="button" data-lang-btn="pt" aria-pressed="true">PT</button><span aria-hidden="true">/</span><button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
   </div>
+  <a href="#order" data-i18n="nav_order">Pedir Online</a>
   <a class="btn btn-red mm-cta" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" data-i18n="book_table">Reservar Mesa</a>
   <p class="mm-hours" data-i18n="everyday_hours">Todos os dias · 12:00–15:30 · 19:00–22:30</p>
 </div>
@@ -133,6 +135,7 @@
       <div class="hero-ctas rise d3">
         <a class="btn btn-ghost" href="menu.html"><span data-i18n="explore_menu">Ver o Menu</span> <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" data-i18n="reserve_table">Reserve a Sua Mesa</a>
+        <a class="btn btn-order" href="#order"><span data-i18n="hero_order">Pedir Online</span> <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
@@ -236,6 +239,43 @@
       <a class="btn btn-red" href="menu.html"><span data-i18n="view_full_menu">Ver Menu Completo</span> <span class="arr" aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href="#takeaway" data-i18n="order_takeaway">Pedir Takeaway</a>
       <span class="note" data-i18n="sig_note">Menu completo com preços na página do menu — ou encomende via Bolt, Uber Eats e Glovo.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PEDIR ONLINE ============ -->
+<section class="order-sec sec-pad" id="order">
+  <div class="wrap">
+    <div class="order-grid">
+      <div class="order-media rv">
+        <img class="rv-img" src="images/opt/extra-sashimi-ice.jpg" alt="Sashimi fresco sobre gelo no Akami Sushi" loading="lazy" width="1200" height="900">
+        <span class="order-jp" aria-hidden="true">お持ち帰り</span>
+      </div>
+      <div class="order-copy">
+        <p class="eyebrow rv" data-i18n="ord_eyebrow">Takeaway &amp; Entrega</p>
+        <h2 class="rv d1" style="margin-top:20px"><span data-i18n="ord_title1">O Seu Sushi Favorito.</span> <em data-i18n="ord_title2">Entregue à Sua Porta.</em></h2>
+        <p class="lead rv d2" style="color:rgba(245,240,231,.78);margin-top:18px" data-i18n="ord_desc">Desfrute da experiência Akami Sushi onde estiver. Explore o nosso menu e saboreie os seus pratos japoneses favoritos em casa. Encomende comodamente através da sua plataforma de entrega preferida.</p>
+
+        <div class="platforms rv d2">
+          <a class="platform-btn bolt" href="https://food.bolt.eu/pt-pt/386-lisbon/p/144578-akami-sushi/" target="_blank" rel="noopener noreferrer">
+            <span class="p-logo" aria-hidden="true"><i class="fas fa-bolt"></i></span>
+            <span class="p-text"><strong>Bolt Food</strong><small data-i18n="ord_bolt_t">Pedir com a Bolt Food</small></span>
+            <span class="p-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="platform-btn uber" href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" rel="noopener noreferrer">
+            <span class="p-logo" aria-hidden="true"><i class="fas fa-utensils"></i></span>
+            <span class="p-text"><strong>Uber Eats</strong><small data-i18n="ord_uber_t">Pedir com a Uber Eats</small></span>
+            <span class="p-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="platform-btn glovo" href="https://glovoapp.com/pt/pt/lisboa/stores/akami-sushi-poke-lis" target="_blank" rel="noopener noreferrer">
+            <span class="p-logo" aria-hidden="true"><i class="fas fa-bag-shopping"></i></span>
+            <span class="p-text"><strong>Glovo</strong><small data-i18n="ord_glovo_t">Pedir com a Glovo</small></span>
+            <span class="p-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <p class="order-note rv d3" data-i18n="ord_note">A disponibilidade e os tempos de entrega são geridos por cada plataforma. Prefere levantar? Ligue-nos: <a href="tel:+351217160316">+351 217 160 316</a>.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -410,9 +450,9 @@
         <div class="delivery-row rv d3" id="takeaway">
           <p class="d-label" data-i18n="takeaway_label">Takeaway — Parceiros de Entrega</p>
           <div class="links">
-            <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi" target="_blank" rel="noopener noreferrer">Bolt Food</a>
+            <a href="https://food.bolt.eu/pt-pt/386-lisbon/p/144578-akami-sushi/" target="_blank" rel="noopener noreferrer">Bolt Food</a>
             <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" rel="noopener noreferrer">Uber Eats</a>
-            <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/" target="_blank" rel="noopener noreferrer">Glovo</a>
+            <a href="https://glovoapp.com/pt/pt/lisboa/stores/akami-sushi-poke-lis" target="_blank" rel="noopener noreferrer">Glovo</a>
           </div>
         </div>
       </div>
@@ -454,6 +494,7 @@
           <li><a href="#gallery" data-i18n="nav_gallery">Galeria</a></li>
           <li><a href="#hours" data-i18n="hours_nav">Horário</a></li>
           <li><a href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" data-i18n="foot_book">Reservar Mesa — TheFork</a></li>
+          <li><a href="#order" data-i18n="nav_order">Pedir Online</a></li>
         </ul>
       </nav>
 
@@ -477,9 +518,9 @@
         <p><a href="https://wa.me/351920309613" target="_blank" rel="noopener noreferrer" data-i18n="whatsapp_us">Fale connosco no WhatsApp</a></p>
         <p style="margin-top:18px"><a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" style="padding:13px 26px" data-i18n="book_table">Reservar Mesa</a></p>
         <p style="margin-top:16px;font-size:.9rem">
-          <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi" target="_blank" rel="noopener noreferrer">Bolt Food</a> ·
+          <a href="https://food.bolt.eu/pt-pt/386-lisbon/p/144578-akami-sushi/" target="_blank" rel="noopener noreferrer">Bolt Food</a> ·
           <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" rel="noopener noreferrer">Uber Eats</a> ·
-          <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/" target="_blank" rel="noopener noreferrer">Glovo</a>
+          <a href="https://glovoapp.com/pt/pt/lisboa/stores/akami-sushi-poke-lis" target="_blank" rel="noopener noreferrer">Glovo</a>
         </p>
       </div>
     </div>
@@ -500,9 +541,10 @@
   </div>
 </footer>
 
-<!-- Botão flutuante de reserva (telemóvel) -->
+<!-- Barra de ações móvel: reservar / pedir -->
 <div class="float-reserve" id="floatReserve">
-  <a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" data-i18n="book_table">Reservar Mesa</a>
+  <a class="btn btn-red" href="https://widget.thefork.com/b635310c-1853-4ec0-8f29-42aa95732856" target="_blank" rel="noopener noreferrer" data-i18n="mob_book">Reservar Mesa</a>
+  <a class="btn btn-order-solid" href="#order" data-i18n="mob_order">Pedir Comida</a>
 </div>
 
 <!-- Consentimento de cookies (RGPD) -->
