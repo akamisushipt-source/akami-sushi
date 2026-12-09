@@ -1,621 +1,327 @@
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-1009915336">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akami Sushi Lisboa | Sushi sem glúten em Telheiras</title>
+<meta name="description" content="Akami Sushi Lisboa, em Telheiras: sushi fresco, opções sem glúten preparadas com cuidado, pratos vegan, rodízio, combinados, poke e pratos quentes. Aberto todos os dias 12:00–15:30 e 19:00–22:30.">
+<link rel="canonical" href="https://akamisushi.pt/">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Akami Sushi Lisboa | Sushi sem glúten em Telheiras">
+<meta property="og:description" content="Sushi fresco em Telheiras, com opções sem glúten preparadas com cuidado, pratos vegan e rodízio.">
+<meta property="og:url" content="https://akamisushi.pt/">
+<meta property="og:image" content="https://akamisushi.pt/images/hero1.jpg">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-1009915336"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','AW-1009915336');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Akami Sushi Lisboa","url":"https://akamisushi.pt/","telephone":"+351217160316","servesCuisine":["Japanese","Sushi"],"acceptsReservations":true,"address":{"@type":"PostalAddress","streetAddress":"Rua Conselheiro José Silvestre Ribeiro 8A","addressLocality":"Lisboa","postalCode":"1600-431","addressCountry":"PT"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"15:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"19:00","closes":"22:30"}],"sameAs":["https://www.instagram.com/akamisushilisboa","https://www.facebook.com/Akamisushipt"]}
 </script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-1009915336');
-</script>
-  <script>
-  function showImage(src) {
-    // Create overlay
-    const overlay = document.createElement("div");
-    overlay.style = `
-      position: fixed;
-      top: 0; left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: rgba(0, 0, 0, 0.95);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      z-index: 9999;
-    `;
-
-    // Create image element
-    const img = document.createElement("img");
-    img.src = src;
-    img.style = `
-      max-width: 90vw;
-      max-height: 90vh;
-      border-radius: 1rem;
-      box-shadow: 0 0 30px rgba(255,255,255,0.3);
-    `;
-
-    // Create close (X) button
-    const closeBtn = document.createElement("div");
-    closeBtn.innerHTML = "&times;";
-    closeBtn.style = `
-      position: absolute;
-      top: 20px;
-      right: 30px;
-      font-size: 48px;
-      font-weight: bold;
-      color: white;
-      cursor: pointer;
-      z-index: 10000;
-      user-select: none;
-    `;
-
-    closeBtn.onclick = () => {
-      document.body.removeChild(overlay);
-    };
-
-    // Append elements
-    overlay.appendChild(img);
-    overlay.appendChild(closeBtn);
-    document.body.appendChild(overlay);
-  }
-</script>
-
-
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Akami Sushi Lisboa | Sushi sem glúten em Telheiras</title>
-  <meta name="description" content="Akami Sushi Lisboa, em Telheiras: sushi fresco, opções sem glúten preparadas com cuidado, pratos vegan, rodízio, combinados, poke e pratos quentes. Aberto todos os dias 12:00–15:30 e 19:00–22:30." />
-  <link rel="canonical" href="https://akamisushi.pt/" />
-  <meta property="og:type" content="restaurant" />
-  <meta property="og:locale" content="pt_PT" />
-  <meta property="og:title" content="Akami Sushi Lisboa | Sushi sem glúten em Telheiras" />
-  <meta property="og:description" content="Sushi fresco em Telheiras, com opções sem glúten preparadas com cuidado, pratos vegan e rodízio. Aberto todos os dias." />
-  <meta property="og:url" content="https://akamisushi.pt/" />
-  <meta property="og:image" content="https://akamisushi.pt/images/hero1.jpg" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "Akami Sushi Lisboa",
-    "url": "https://akamisushi.pt/",
-    "telephone": "+351217160316",
-    "servesCuisine": ["Japanese", "Sushi"],
-    "acceptsReservations": true,
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Rua Conselheiro José Silvestre Ribeiro 8A",
-      "addressLocality": "Lisboa",
-      "postalCode": "1600-431",
-      "addressCountry": "PT"
-    },
-    "openingHoursSpecification": [
-      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"15:30"},
-      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"19:00","closes":"22:30"}
-    ],
-    "sameAs": [
-      "https://www.instagram.com/akamisushilisboa",
-      "https://www.facebook.com/Akamisushipt"
-    ]
-  }
-  </script>
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<!-- Font Awesome for social icons -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            serif: ['Playfair Display', 'serif'],
-          },
-          colors: {
-            akami: '#B91C1C'
-          }
-        }
-      }
-    };
-    
-  </script>
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
-    .fade-in {
-      opacity: 0;
-      animation: fadeIn 1.2s forwards;
-    }
-    @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-  </style>
-
-  <style>
-@keyframes fadeSlider {
-  0%, 100% {opacity: 0;}
-  10%, 30% {opacity: 1;}
-}
-.animate-fade-slider {
-  animation: fadeSlider 12s infinite;
-  position: absolute;
-}
-.animate-fade-slider.delay-1 {
-  animation-delay: 4s;
-}
-.animate-fade-slider.delay-2 {
-  animation-delay: 8s;
-}
-
-
-    section {
-  border: 1px solid #e5e7eb; /* light gray */
-  border-radius: 12px;
-  padding: 2rem;
-  margin: 2rem 0;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
-}
-
-    
-</style>
 <style>
-  .logo-glow {
-    animation: glow 2s ease-in-out infinite alternate, bounce 2s infinite;
-  }
-
-  @keyframes glow {
-    from {
-      filter: drop-shadow(0 0 5px #f43f5e);
-    }
-    to {
-      filter: drop-shadow(0 0 20px #f43f5e);
-    }
-  }
-
-  @keyframes bounce {
-    0%, 100% {
-      transform: translateY(0);
-    }
-    50% {
-      transform: translateY(-8px);
-    }
-  }
-  .lang-switch { position:absolute; top:1rem; right:1rem; z-index:30; display:flex; gap:.35rem; background:rgba(0,0,0,.55); padding:.35rem; border-radius:999px; }
-  .lang-switch button { color:#fff; padding:.35rem .75rem; border-radius:999px; font-weight:700; }
-  .lang-switch button[aria-pressed="true"] { background:#B91C1C; }
+:root{--ink:#171412;--muted:#6f655d;--cream:#fbf7f0;--paper:#fffdf9;--red:#b42318;--red-dark:#8f1d14;--gold:#c99a4a;--line:#eadfd2;--green:#16834a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.wrap{width:min(1160px,calc(100% - 40px));margin:0 auto}
+.topbar{position:fixed;inset:0 0 auto;z-index:50;background:rgba(20,16,14,.72);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.topbar-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.brand img{width:46px;height:46px;object-fit:contain;border-radius:50%;background:#fff;padding:3px}
+.nav{display:flex;align-items:center;gap:26px;font-size:.95rem;font-weight:600}.nav a{opacity:.92}.nav a:hover{opacity:1;color:#ffd9a8}
+.lang{display:flex;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:3px}.lang button{border:0;background:transparent;color:#fff;padding:6px 11px;border-radius:999px;font-weight:800;cursor:pointer}.lang button[aria-pressed=true]{background:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font-weight:800;border:1px solid transparent;transition:.2s;cursor:pointer}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px rgba(180,35,24,.28)}.btn-red:hover{background:var(--red-dark);transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.btn-small{padding:10px 18px}
+.hero{min-height:100svh;display:grid;align-items:center;color:#fff;position:relative;overflow:hidden;background:#171412}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,9,8,.82),rgba(12,9,8,.52) 52%,rgba(12,9,8,.18)),url('images/hero1.jpg') center/cover}
+.hero-content{position:relative;padding:150px 0 90px;max-width:760px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:#ffd9a8;margin:0 0 18px}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.04;margin:0;font-weight:650}
+h1{font-size:clamp(3.4rem,9vw,7.2rem);letter-spacing:-.035em}
+.hero p.lead{font-size:clamp(1.15rem,2.4vw,1.45rem);max-width:640px;color:#f5eee6;margin:26px 0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.pill{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);backdrop-filter:blur(8px);padding:9px 14px;border-radius:999px;font-weight:700;font-size:.94rem}
+section{padding:96px 0}.section-head{max-width:760px;margin-bottom:42px}.section-head.center{margin-inline:auto;text-align:center}
+h2{font-size:clamp(2.4rem,5vw,4rem);letter-spacing:-.025em}.section-head p{color:var(--muted);font-size:1.12rem;margin:18px 0 0}
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
+.photo-card{border-radius:32px;overflow:hidden;box-shadow:0 28px 70px rgba(50,35,25,.18)}.photo-card img{width:100%;height:620px;object-fit:cover}
+.copy p{color:var(--muted);font-size:1.08rem}.gluten{margin-top:28px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:22px;padding:26px;box-shadow:0 16px 40px rgba(80,55,35,.08)}
+.gluten h3{margin:0 0 8px;font-size:1.3rem}.gluten p{margin:0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 14px 36px rgba(80,55,35,.06)}
+.card .icon{font-size:2rem;margin-bottom:16px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted)}
+.dark{background:#171412;color:#fff}.dark .section-head p{color:#cfc4b8}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.menu-grid button,.gallery button{border:0;padding:0;background:none;cursor:zoom-in;border-radius:24px;overflow:hidden}
+.menu-grid img{width:100%;height:420px;object-fit:cover;object-position:top;background:#fff;transition:.35s}.menu-grid button:hover img,.gallery button:hover img{transform:scale(1.035)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.gallery img{width:100%;height:280px;object-fit:cover;transition:.35s}
+.booking{background:linear-gradient(180deg,#fff7ec,var(--cream))}
+.booking-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:48px;align-items:start}
+.booking-info{position:sticky;top:110px}.booking-info ul{list-style:none;padding:0;margin:28px 0;display:grid;gap:14px;color:var(--muted);font-weight:600}
+form{background:#fff;border:1px solid var(--line);border-radius:30px;padding:34px;box-shadow:0 28px 70px rgba(80,55,35,.12)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}label{display:block;font-weight:750;font-size:.95rem}
+input,select,textarea{width:100%;margin-top:8px;border:1px solid #ddd2c5;border-radius:14px;padding:14px 15px;font:inherit;background:#fff;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:3px solid rgba(201,154,74,.25);border-color:var(--gold)}
+.full{grid-column:1/-1}.submit{width:100%;margin-top:22px;background:var(--green);color:#fff;font-size:1.08rem}.submit:hover{background:#116f3e}
+.fine{font-size:.9rem;color:var(--muted);text-align:center;margin:16px 0 0}
+.delivery{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.delivery a{padding:14px 24px;border-radius:999px;font-weight:800;background:#fff;border:1px solid var(--line);box-shadow:0 10px 28px rgba(80,55,35,.07)}
+.find-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:stretch}.contact-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px}
+.contact-card p{color:var(--muted)}.contact-card strong{color:var(--ink)}.map{border:0;width:100%;min-height:430px;height:100%;border-radius:28px;box-shadow:0 20px 50px rgba(80,55,35,.12)}
+footer{background:#120f0e;color:#d8cec4;padding:54px 0 96px}.footer-inner{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}.footer-inner strong{color:#fff;font-size:1.2rem}
+.social{display:flex;gap:14px;flex-wrap:wrap}.social a{border:1px solid rgba(255,255,255,.22);padding:9px 14px;border-radius:999px;font-weight:700}
+.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:60;background:var(--green);color:#fff;border-radius:999px;padding:14px 20px;font-weight:850;box-shadow:0 18px 42px rgba(0,0,0,.25)}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:24px}.lightbox.open{display:flex}.lightbox img{max-width:min(1100px,100%);max-height:92vh;border-radius:18px}.lightbox button{position:absolute;top:18px;right:22px;border:0;background:transparent;color:#fff;font-size:44px;cursor:pointer}
+@media(max-width:900px){.nav a:not(.btn){display:none}.split,.booking-grid,.find-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.menu-grid{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}.photo-card img{height:440px}.booking-info{position:static}section{padding:72px 0}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}.brand span{display:none}.topbar-inner{height:64px}.hero-content{padding:125px 0 76px}.cards,.menu-grid,.form-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;gap:10px}.gallery img{height:190px}.menu-grid img{height:360px}form{padding:24px}.whatsapp-float{left:16px;right:16px;text-align:center}}
 </style>
-
 </head>
-
-<script>
-  function showImage(src) {
-    const overlay = document.createElement("div");
-    overlay.style = "position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.9);display:flex;justify-content:center;align-items:center;z-index:9999;";
-    const img = document.createElement("img");
-    img.src = src;
-    img.style = "max-width:90vw;max-height:90vh;border-radius:1rem;";
-    overlay.onclick = () => document.body.removeChild(overlay);
-    overlay.appendChild(img);
-    document.body.appendChild(overlay);
-  }
-</script>
-
-<body class="bg-white text-gray-800 font-sans text-[18px] fade-in">
-
-  
-
-  
-
-  <div class="p-6 max-w-7xl mx-auto">
-  <header class="relative h-screen w-full overflow-hidden">
-  <!-- Background Image -->
-  <img src="images/bg.jpg" alt="Akami Sushi Background" class="absolute inset-0 w-full h-full object-cover z-0" />
-
-  <!-- Dark Overlay -->
-  <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
-  <div class="lang-switch" role="group" aria-label="Language / Idioma">
-    <button type="button" data-lang-switch="pt" aria-pressed="true">PT</button>
-    <button type="button" data-lang-switch="en" aria-pressed="false">EN</button>
-  </div>
-
-  <!-- Centered Logo, Title & Language -->
-  <div class="relative z-20 flex flex-col items-center justify-center text-center h-full text-white px-4">
-    <!-- Logo and Title -->
-<img src="logo.png" alt="Akami Sushi Logo" class="w-36 md:w-48 lg:w-60 object-contain mb-4 logo-glow hover:scale-110 transition-transform duration-500">
-
-
-    <h1 class="text-4xl md:text-6xl font-serif tracking-wide mb-2">Akami Sushi</h1>
-
-    <!-- Subtitle (optional) -->
-    <p class="text-lg md:text-xl text-gray-200 mb-6" data-pt="Sushi fresco em Telheiras • Sem glúten • Vegan • Rodízio" data-en="Fresh sushi in Telheiras • Gluten-free • Vegan • All-you-can-eat">Sushi fresco em Telheiras • Sem glúten • Vegan • Rodízio</p>
-    <p class="text-lg md:text-xl text-gray-200 mb-6" data-pt="Almoço • Jantar • &lt;a href=&quot;#takeawayto&quot;&gt;Takeaway e entrega&lt;/a&gt;&lt;br&gt;&lt;span class=&quot;text-base md:text-lg&quot;&gt;Todos os dias: 12:00–15:30 | 19:00–22:30&lt;/span&gt;" data-en="Lunch • Dinner • &lt;a href=&quot;#takeawayto&quot;&gt;Takeaway and delivery&lt;/a&gt;&lt;br&gt;&lt;span class=&quot;text-base md:text-lg&quot;&gt;Open every day: 12:00–15:30 | 19:00–22:30&lt;/span&gt;">Almoço • Jantar • <a href="#takeawayto">Takeaway e entrega</a><br><span class="text-base md:text-lg">Todos os dias: 12:00–15:30 | 19:00–22:30</span></p>
-     <p class="text-lg md:text-xl text-gray-200 mb-6 flex flex-col md:flex-row gap-4 items-center justify-center">
-  <span data-pt="Reservas e takeaway:" data-en="Reservations and takeaway:">Reservas e takeaway:</span>
-  <a href="tel:+351217160316" class="flex items-center gap-2 hover:text-gray-300 transition">
-    <i class="fas fa-phone text-white"></i>
-    <span class="text-white">+351 217 160 316</span>
-  </a> <span data-pt="ou" data-en="or">ou</span>
-  <a href="https://wa.me/351920309613" target="_blank" class="flex items-center gap-2 hover:text-gray-300 transition">
-    <i class="fab fa-whatsapp text-white"></i>
-    <span class="text-white">WhatsApp 920 309 613</span>
-  </a>
-</p>
-    <a href="#reservas" class="mt-2 inline-block bg-red-700 hover:bg-red-800 text-white text-lg font-bold px-8 py-3 rounded-full shadow-lg transition" data-pt="📅 Reservar uma mesa" data-en="📅 Book a table">📅 Reservar uma mesa</a>
-    </div>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top"><img src="logo.png" alt="Akami Sushi logo"><span>Akami Sushi Lisboa</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#sobre" data-pt="Sobre" data-en="About">Sobre</a>
+      <a href="#menu" data-pt="Menu" data-en="Menu">Menu</a>
+      <a href="#galeria" data-pt="Galeria" data-en="Gallery">Galeria</a>
+      <a href="#contactos" data-pt="Contactos" data-en="Contact">Contactos</a>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang-switch="pt" aria-pressed="true">PT</button>
+        <button type="button" data-lang-switch="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn-red btn-small" href="#reservas" data-pt="Reservar" data-en="Book">Reservar</a>
+    </nav>
   </div>
 </header>
 
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap hero-content">
+      <p class="eyebrow" data-pt="Telheiras · Lisboa" data-en="Telheiras · Lisbon">Telheiras · Lisboa</p>
+      <h1 data-pt="Sushi fresco, feito com cuidado." data-en="Fresh sushi, made with care.">Sushi fresco, feito com cuidado.</h1>
+      <p class="lead" data-pt="Opções sem glúten preparadas separadamente, pratos vegan, rodízio, combinados, poke e pratos quentes num espaço calmo e familiar." data-en="Gluten-free options prepared separately, vegan dishes, all-you-can-eat rodízio, combinations, poke and hot dishes in a calm, family-friendly space.">Opções sem glúten preparadas separadamente, pratos vegan, rodízio, combinados, poke e pratos quentes num espaço calmo e familiar.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="#reservas" data-pt="Reservar uma mesa" data-en="Book a table">Reservar uma mesa</a>
+        <a class="btn btn-ghost" href="#menu" data-pt="Ver o menu" data-en="View the menu">Ver o menu</a>
+      </div>
+      <div class="hero-meta">
+        <span class="pill" data-pt="Todos os dias · 12:00–15:30" data-en="Every day · 12:00–15:30">Todos os dias · 12:00–15:30</span>
+        <span class="pill" data-pt="Jantar · 19:00–22:30" data-en="Dinner · 19:00–22:30">Jantar · 19:00–22:30</span>
+        <span class="pill">217 160 316</span>
+      </div>
+    </div>
+  </section>
 
-<section class="relative w-full h-[80vh] overflow-hidden">
-  <div class="absolute inset-0 animate-fade-slider">
-    <img src="images/hero1.jpg" class="object-cover w-full h-full" alt="Sushi Slide 1">
-  </div>
-  <div class="absolute inset-0 animate-fade-slider delay-1">
-    <img src="images/hero2.jpg" class="object-cover w-full h-full" alt="Sushi Slide 2">
-  </div>
-  <div class="absolute inset-0 animate-fade-slider delay-2">
-    <img src="images/hero3.jpg" class="object-cover w-full h-full" alt="Sushi Slide 3">
-  </div>
-  <div class="absolute inset-0 flex items-center justify-center text-white text-center px-4">
+  <section id="sobre">
+    <div class="wrap split">
+      <div class="photo-card"><img src="images/sushi1.jpg" alt="Sushi fresco no Akami Sushi Lisboa"></div>
+      <div class="copy">
+        <p class="eyebrow" style="color:var(--red)" data-pt="Bem-vindo ao Akami" data-en="Welcome to Akami">Bem-vindo ao Akami</p>
+        <h2 data-pt="Um restaurante japonês acolhedor em Telheiras." data-en="A welcoming Japanese restaurant in Telheiras.">Um restaurante japonês acolhedor em Telheiras.</h2>
+        <p data-pt="Servimos sushi e sashimi frescos, combinados para partilhar, rodízio, poke, entradas e pratos quentes. É um lugar tranquilo para almoços, jantares em família, aniversários e refeições com amigos." data-en="We serve fresh sushi and sashimi, sharing combinations, all-you-can-eat rodízio, poke, starters and hot dishes. It is a relaxed place for lunch, family dinners, birthdays and meals with friends.">Servimos sushi e sashimi frescos, combinados para partilhar, rodízio, poke, entradas e pratos quentes. É um lugar tranquilo para almoços, jantares em família, aniversários e refeições com amigos.</p>
+        <div class="gluten">
+          <h3 data-pt="🌾 Sem glúten, com cuidado" data-en="🌾 Gluten-free, with care">🌾 Sem glúten, com cuidado</h3>
+          <p data-pt="Informe-nos da sua condição e preparamos o seu pedido separadamente, com molho de soja sem glúten disponível. Não somos uma cozinha exclusivamente sem glúten, por isso fale sempre connosco sobre alergias, intolerâncias ou doença celíaca." data-en="Tell us about your condition and we will prepare your order separately, with gluten-free soy sauce available. We are not a dedicated gluten-free kitchen, so please always talk to us about allergies, intolerances or coeliac disease.">Informe-nos da sua condição e preparamos o seu pedido separadamente, com molho de soja sem glúten disponível. Não somos uma cozinha exclusivamente sem glúten, por isso fale sempre connosco sobre alergias, intolerâncias ou doença celíaca.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap cards">
+      <article class="card"><div class="icon">🍣</div><h3 data-pt="Sushi fresco" data-en="Fresh sushi">Sushi fresco</h3><p data-pt="Nigiri, sashimi, maki e combinados preparados na hora." data-en="Nigiri, sashimi, maki and combinations prepared to order.">Nigiri, sashimi, maki e combinados preparados na hora.</p></article>
+      <article class="card"><div class="icon">🌾</div><h3 data-pt="Opções sem glúten" data-en="Gluten-free options">Opções sem glúten</h3><p data-pt="Preparação separada e molho de soja sem glúten." data-en="Separate preparation and gluten-free soy sauce.">Preparação separada e molho de soja sem glúten.</p></article>
+      <article class="card"><div class="icon">🥗</div><h3 data-pt="Vegan e vegetariano" data-en="Vegan and vegetarian">Vegan e vegetariano</h3><p data-pt="Escolhas frescas para todos à mesa." data-en="Fresh choices for everyone at the table.">Escolhas frescas para todos à mesa.</p></article>
+      <article class="card"><div class="icon">👨‍👩‍👧‍👦</div><h3 data-pt="Para famílias" data-en="For families">Para famílias</h3><p data-pt="Rodízio, pratos quentes e um ambiente calmo." data-en="All-you-can-eat, hot dishes and a calm atmosphere.">Rodízio, pratos quentes e um ambiente calmo.</p></article>
+    </div>
+  </section>
+
+  <section id="menu" class="dark">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow" data-pt="O nosso menu" data-en="Our menu">O nosso menu</p>
+        <h2 data-pt="Escolha os seus favoritos." data-en="Choose your favourites.">Escolha os seus favoritos.</h2>
+        <p data-pt="Toque numa página do menu para ver maior. Para alergias ou pedidos sem glúten, fale connosco antes de pedir." data-en="Tap a menu page to view it larger. For allergies or gluten-free requests, please talk to us before ordering.">Toque numa página do menu para ver maior. Para alergias ou pedidos sem glúten, fale connosco antes de pedir.</p>
+      </div>
+      <div class="menu-grid">
+        <button type="button" data-lightbox><img src="images/WhatsApp Image 2025-07-07 at 15.48.29_6daa514b.jpg" alt="Página do menu Akami Sushi"></button>
+        <button type="button" data-lightbox><img src="images/WhatsApp Image 2025-07-07 at 15.48.29_ca1c567c.jpg" alt="Página do menu Akami Sushi"></button>
+        <button type="button" data-lightbox><img src="images/WhatsApp Image 2025-07-07 at 15.48.28_f3a285f7.jpg" alt="Página do menu Akami Sushi"></button>
+        <button type="button" data-lightbox><img src="images/WhatsApp Image 2025-07-07 at 15.48.28_c1fff619.jpg" alt="Página do menu Akami Sushi"></button>
+        <button type="button" data-lightbox><img src="images/WhatsApp Image 2025-07-07 at 15.48.28_bcf011e7.jpg" alt="Página do menu Akami Sushi"></button>
+        <button type="button" data-lightbox><img src="images/WhatsApp Image 2025-07-07 at 15.48.29_88c6e5e6.jpg" alt="Página do menu Akami Sushi"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow" style="color:var(--red)" data-pt="Galeria" data-en="Gallery">Galeria</p>
+        <h2 data-pt="Feito para partilhar." data-en="Made for sharing.">Feito para partilhar.</h2>
+      </div>
+      <div class="gallery">
+        <button type="button" data-lightbox><img src="images/hero2.jpg" alt="Prato de sushi Akami"></button>
+        <button type="button" data-lightbox><img src="images/sushi2.jpg" alt="Variedade de sushi Akami"></button>
+        <button type="button" data-lightbox><img src="images/hotdish1.jpg" alt="Prato quente Akami"></button>
+        <button type="button" data-lightbox><img src="images/hero3.jpg" alt="Sushi Akami Sushi Lisboa"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="reservas" class="booking">
+    <div class="wrap booking-grid">
+      <div class="booking-info">
+        <p class="eyebrow" style="color:var(--red)" data-pt="Reservas" data-en="Reservations">Reservas</p>
+        <h2 data-pt="Reserve a sua mesa." data-en="Book your table.">Reserve a sua mesa.</h2>
+        <p style="color:var(--muted);font-size:1.1rem" data-pt="Preencha o formulário e envie o pedido diretamente para o nosso WhatsApp. Confirmamos a reserva na resposta." data-en="Fill in the form and send your request directly to our WhatsApp. We will confirm your booking in our reply.">Preencha o formulário e envie o pedido diretamente para o nosso WhatsApp. Confirmamos a reserva na resposta.</p>
+        <ul>
+          <li data-pt="🕛 Almoço todos os dias: 12:00–15:30" data-en="🕛 Lunch every day: 12:00–15:30">🕛 Almoço todos os dias: 12:00–15:30</li>
+          <li data-pt="🌙 Jantar todos os dias: 19:00–22:30" data-en="🌙 Dinner every day: 19:00–22:30">🌙 Jantar todos os dias: 19:00–22:30</li>
+          <li data-pt="📍 R. Conselheiro José Silvestre Ribeiro 8A, Telheiras" data-en="📍 R. Conselheiro José Silvestre Ribeiro 8A, Telheiras">📍 R. Conselheiro José Silvestre Ribeiro 8A, Telheiras</li>
+          <li data-pt="📞 217 160 316 · WhatsApp 920 309 613" data-en="📞 217 160 316 · WhatsApp 920 309 613">📞 217 160 316 · WhatsApp 920 309 613</li>
+        </ul>
+      </div>
+
+      <form id="reservation-form">
+        <div class="form-grid">
+          <label><span data-pt="Nome" data-en="Name">Nome</span><input id="res-name" type="text" required autocomplete="name"></label>
+          <label><span data-pt="Telemóvel / WhatsApp" data-en="Mobile / WhatsApp">Telemóvel / WhatsApp</span><input id="res-phone" type="tel" required autocomplete="tel" placeholder="+351 ..."></label>
+          <label><span data-pt="Data" data-en="Date">Data</span><input id="res-date" type="date" required></label>
+          <label><span data-pt="Hora" data-en="Time">Hora</span>
+            <select id="res-time" required>
+              <option value="" data-pt="Escolha a hora" data-en="Choose a time">Escolha a hora</option>
+              <optgroup label="Almoço / Lunch"><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option></optgroup>
+              <optgroup label="Jantar / Dinner"><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option></optgroup>
+            </select>
+          </label>
+          <label><span data-pt="Número de pessoas" data-en="Number of guests">Número de pessoas</span>
+            <select id="res-guests" required>
+              <option value="" data-pt="Escolha" data-en="Choose">Escolha</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+              <option value="10+" data-pt="Mais de 10" data-en="More than 10">Mais de 10</option>
+            </select>
+          </label>
+          <label><span data-pt="Ocasião (opcional)" data-en="Occasion (optional)">Ocasião (opcional)</span>
+            <select id="res-occasion">
+              <option value="" data-pt="Sem ocasião especial" data-en="No special occasion">Sem ocasião especial</option>
+              <option value="Aniversário / Birthday" data-pt="Aniversário" data-en="Birthday">Aniversário</option>
+              <option value="Família / Family" data-pt="Família" data-en="Family">Família</option>
+              <option value="Negócios / Business" data-pt="Negócios" data-en="Business">Negócios</option>
+              <option value="Romântico / Romantic" data-pt="Romântico" data-en="Romantic">Romântico</option>
+            </select>
+          </label>
+          <label class="full"><span data-pt="Notas, alergias ou pedidos especiais" data-en="Notes, allergies or special requests">Notas, alergias ou pedidos especiais</span>
+            <textarea id="res-notes" rows="3" placeholder="Ex.: sem glúten, cadeira de bebé, mesa tranquila..."></textarea>
+          </label>
+        </div>
+        <button class="btn submit" type="submit"><span data-pt="Enviar reserva pelo WhatsApp" data-en="Send booking via WhatsApp">Enviar reserva pelo WhatsApp</span></button>
+        <p class="fine" data-pt="O WhatsApp abre com a mensagem preenchida. Toque em enviar para recebermos o pedido." data-en="WhatsApp opens with the message filled in. Tap send so we receive your request.">O WhatsApp abre com a mensagem preenchida. Toque em enviar para recebermos o pedido.</p>
+      </form>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <div class="section-head center">
+        <h2 data-pt="Prefere pedir em casa?" data-en="Prefer to order at home?">Prefere pedir em casa?</h2>
+        <p data-pt="Também pode pedir takeaway por telefone ou WhatsApp." data-en="You can also order takeaway by phone or WhatsApp.">Também pode pedir takeaway por telefone ou WhatsApp.</p>
+      </div>
+      <div class="delivery">
+        <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi" target="_blank" rel="noopener">Bolt Food</a>
+        <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" rel="noopener">Uber Eats</a>
+        <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/" target="_blank" rel="noopener">Glovo</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contactos" style="padding-top:20px">
+    <div class="wrap find-grid">
+      <div class="contact-card">
+        <p class="eyebrow" style="color:var(--red)" data-pt="Como chegar" data-en="Find us">Como chegar</p>
+        <h2 data-pt="Estamos em Telheiras." data-en="We are in Telheiras.">Estamos em Telheiras.</h2>
+        <p><strong>Akami Sushi Lisboa</strong><br>R. Conselheiro José Silvestre Ribeiro 8A<br>1600-431 Lisboa · Telheiras/Carnide</p>
+        <p><strong data-pt="Horário" data-en="Opening hours">Horário</strong><br><span data-pt="Todos os dias: 12:00–15:30 e 19:00–22:30" data-en="Every day: 12:00–15:30 and 19:00–22:30">Todos os dias: 12:00–15:30 e 19:00–22:30</span></p>
+        <p><strong data-pt="Reservas e takeaway" data-en="Reservations and takeaway">Reservas e takeaway</strong><br><a href="tel:+351217160316">217 160 316</a><br><a href="https://wa.me/351920309613" target="_blank" rel="noopener">WhatsApp 920 309 613</a></p>
+        <a class="btn btn-red" href="#reservas" data-pt="Reservar agora" data-en="Book now">Reservar agora</a>
+      </div>
+      <iframe class="map" title="Mapa do Akami Sushi Lisboa em Telheiras" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.168479055289!2d-9.180463799999998!3d38.75983959999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193350a62db15f%3A0x5bda4d8dfce15f51!2sAkami%20Sushi!5e0!3m2!1spt!2spt!4v1751978046351!5m2!1spt!2spt" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
     <div>
-      <h1 class="text-5xl font-[Playfair Display] drop-shadow-lg">Akami Sushi</h1>
-      <p class="text-xl font-[Inter] mt-2 drop-shadow" data-pt="Sushi sem glúten, preparado com cuidado em Telheiras" data-en="Gluten-free sushi, prepared with care in Telheiras">Sushi sem glúten, preparado com cuidado em Telheiras</p>
+      <strong>Akami Sushi Lisboa</strong>
+      <p data-pt="Sushi fresco em Telheiras · Sem glúten · Vegan · Rodízio" data-en="Fresh sushi in Telheiras · Gluten-free · Vegan · All-you-can-eat">Sushi fresco em Telheiras · Sem glúten · Vegan · Rodízio</p>
+      <p data-pt="© 2026 Akami Sushi Lisboa. Todos os direitos reservados." data-en="© 2026 Akami Sushi Lisboa. All rights reserved.">© 2026 Akami Sushi Lisboa. Todos os direitos reservados.</p>
     </div>
-  </div>
-</section>
-
-    <section class="my-16 text-center">
-      <h2 class="text-5xl font-serif mb-6" data-pt="🍣 Sobre nós" data-en="🍣 About us">🍣 Sobre nós</h2>
-      <p class="text-xl leading-relaxed max-w-3xl mx-auto fade-in" data-pt="Bem-vindo ao &lt;strong&gt;Akami Sushi Lisboa&lt;/strong&gt;, o seu restaurante japonês em &lt;strong&gt;Telheiras&lt;/strong&gt;. Servimos sushi fresco, sashimi, combinados, rodízio, poke e pratos quentes, com opções vegetarianas e vegan e um atendimento próximo e familiar." data-en="Welcome to &lt;strong&gt;Akami Sushi Lisboa&lt;/strong&gt;, your Japanese restaurant in &lt;strong&gt;Telheiras&lt;/strong&gt;. We serve fresh sushi, sashimi, sharing combinations, all-you-can-eat rodízio, poke and hot dishes, with vegetarian and vegan options and warm, family-friendly service.">
-        Bem-vindo ao <strong>Akami Sushi Lisboa</strong>, o seu restaurante japonês em <strong>Telheiras</strong>. Servimos sushi fresco, sashimi, combinados, rodízio, poke e pratos quentes, com opções vegetarianas e vegan e um atendimento próximo e familiar.
-      </p>
-      <div class="max-w-3xl mx-auto mt-8 rounded-2xl bg-red-50 border border-red-100 p-6 text-left">
-        <h3 class="text-2xl font-semibold mb-3" data-pt="🌾 Opções sem glúten preparadas com cuidado" data-en="🌾 Gluten-free options prepared with care">🌾 Opções sem glúten preparadas com cuidado</h3>
-        <p class="text-lg leading-relaxed" data-pt="Levamos os pedidos sem glúten muito a sério. Informe-nos da sua condição e preparamos o seu pedido separadamente, com molho de soja sem glúten disponível. Não somos uma cozinha exclusivamente sem glúten, por isso fale sempre connosco sobre alergias, intolerâncias ou doença celíaca." data-en="We take gluten-free orders very seriously. Tell us about your condition and we will prepare your order separately, with gluten-free soy sauce available. We are not a dedicated gluten-free kitchen, so please always talk to us about allergies, intolerances or coeliac disease.">Levamos os pedidos sem glúten muito a sério. Informe-nos da sua condição e preparamos o seu pedido separadamente, com molho de soja sem glúten disponível. Não somos uma cozinha exclusivamente sem glúten, por isso fale sempre connosco sobre alergias, intolerâncias ou doença celíaca.</p>
-      </div>
-    </section>
-<section class="bg-white py-16 px-6 md:px-12">
-  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10">
-    
-    <!-- Image Collage -->
-    <div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
-      <img src="images/sushi1.jpg" alt="Sushi Dish" class="rounded-2xl shadow-lg object-cover h-48 w-full">
-      <img src="images/hotdish1.jpg" alt="Hot Dish" class="rounded-2xl shadow-lg object-cover h-48 w-full">
-      <img src="images/complimentary1.jpeg" alt="Complimentary Dish" class="rounded-2xl shadow-lg object-cover h-48 w-full">
-      <img src="images/sushi2.jpg" alt="Sushi Variety" class="rounded-2xl shadow-lg object-cover h-48 w-full">
+    <div class="social">
+      <a href="https://www.instagram.com/akamisushilisboa" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/Akamisushipt" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://wa.me/351920309613" target="_blank" rel="noopener">WhatsApp</a>
     </div>
-
-    <!-- Text Content -->
-  <div class="w-full md:w-1/2 text-gray-800">
-  <h2 class="text-3xl font-bold mb-4" data-pt="Coma connosco em Telheiras" data-en="Dine with us in Telheiras">Coma connosco em Telheiras</h2>
-  <p class="mb-4 text-lg" data-pt="No &lt;strong&gt;Akami Sushi&lt;/strong&gt; encontra sushi e sashimi frescos, combinados para partilhar, &lt;strong&gt;rodízio&lt;/strong&gt;, poke, entradas e pratos quentes. Também temos opções &lt;strong&gt;sem glúten&lt;/strong&gt;, vegetarianas e vegan." data-en="At &lt;strong&gt;Akami Sushi&lt;/strong&gt; you will find fresh sushi and sashimi, sharing combinations, &lt;strong&gt;all-you-can-eat rodízio&lt;/strong&gt;, poke, starters and hot dishes. We also have &lt;strong&gt;gluten-free&lt;/strong&gt;, vegetarian and vegan options.">
-    No <strong>Akami Sushi</strong> encontra sushi e sashimi frescos, combinados para partilhar, <strong>rodízio</strong>, poke, entradas e pratos quentes. Também temos opções <strong>sem glúten</strong>, vegetarianas e vegan.
-  </p>
-  <p class="text-lg" data-pt="Um espaço calmo e acolhedor para almoços, jantares em família, aniversários e refeições com amigos, em Telheiras/Carnide." data-en="A calm, welcoming space for lunch, family dinners, birthdays and meals with friends in Telheiras/Carnide.">
-    Um espaço calmo e acolhedor para almoços, jantares em família, aniversários e refeições com amigos, em Telheiras/Carnide.
-  </p>
-
-  <!-- New Block: Lunch, Dinner, Takeaway -->
-  <h3 class="text-2xl font-semibold mt-8 mb-4" data-pt="🍽️ Almoço, jantar ou takeaway" data-en="🍽️ Lunch, dinner or takeaway">🍽️ Almoço, jantar ou takeaway</h3>
-  <ul class="space-y-4 text-left text-gray-700">
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">🍱</span>
-      <span data-pt="&lt;strong&gt;Almoço:&lt;/strong&gt; sushi fresco e leve, todos os dias das 12:00 às 15:30." data-en="&lt;strong&gt;Lunch:&lt;/strong&gt; fresh, light sushi every day from 12:00 to 15:30."><strong>Almoço:</strong> sushi fresco e leve, todos os dias das 12:00 às 15:30.</span>
-    </li>
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">🌙</span>
-      <span data-pt="&lt;strong&gt;Jantar:&lt;/strong&gt; combinados, rodízio e pratos quentes, todos os dias das 19:00 às 22:30." data-en="&lt;strong&gt;Dinner:&lt;/strong&gt; combinations, all-you-can-eat rodízio and hot dishes every day from 19:00 to 22:30."><strong>Jantar:</strong> combinados, rodízio e pratos quentes, todos os dias das 19:00 às 22:30.</span>
-    </li>
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">🏠</span>
-      <span data-pt="&lt;strong&gt;Takeaway e entrega:&lt;/strong&gt; peça por telefone, WhatsApp ou nas plataformas de entrega." data-en="&lt;strong&gt;Takeaway and delivery:&lt;/strong&gt; order by phone, WhatsApp or delivery platforms."><strong>Takeaway e entrega:</strong> peça por telefone, WhatsApp ou nas plataformas de entrega.</span>
-    </li>
-    <li class="flex items-start gap-3">
-      <span class="text-red-500 text-xl">👨‍👩‍👧‍👦</span>
-      <span data-pt="&lt;strong&gt;Para todos:&lt;/strong&gt; famílias, crianças e clientes sem glúten, vegetarianos ou vegan são bem-vindos." data-en="&lt;strong&gt;For everyone:&lt;/strong&gt; families, children and gluten-free, vegetarian or vegan customers are welcome."><strong>Para todos:</strong> famílias, crianças e clientes sem glúten, vegetarianos ou vegan são bem-vindos.</span>
-    </li>
-  </ul>
-
-  <!-- Call to Action Button -->
-  <a href="#menu-gallery" class="inline-block mt-6 px-6 py-3 bg-red-600 text-white text-lg font-semibold rounded-full shadow-lg hover:bg-red-700 transition duration-300">
-    <span data-pt="🍱 Ver o menu" data-en="🍱 View the menu">🍱 Ver o menu</span>
-  </a>
-</div>
-
-</section>
-
-  <section class="my-10 text-center">
-  <h2 class="text-5xl font-serif mb-4" id="takeawayto" data-pt="🍱 Pedir online" data-en="🍱 Order online">🍱 Pedir online</h2>
-
-  <!-- Bolt Food: green background -->
-  <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi"
-     target="_blank"
-     class="bg-[#32bb78] hover:bg-[#28a36a] text-white font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     <span data-pt="Pedir no Bolt Food" data-en="Order on Bolt Food">Pedir no Bolt Food</span>
-  </a>
-
-  <!-- Uber Eats: black background, green text -->
-  <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA"
-     target="_blank"
-     class="bg-black hover:bg-gray-900 text-[#06c167] font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     <span data-pt="Pedir no Uber Eats" data-en="Order on Uber Eats">Pedir no Uber Eats</span>
-  </a>
-
-  <!-- Glovo: yellow background -->
-  <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/"
-     target="_blank"
-     class="bg-[#fcd300] hover:bg-[#f1c40f] text-black font-bold py-3 px-6 rounded-full m-2 inline-block transition-all duration-300">
-     <span data-pt="Pedir na Glovo" data-en="Order on Glovo">Pedir na Glovo</span>
-  </a>
-</section>
-
-
-   <section class="my-12">
-  <h2 class="text-5xl font-serif mb-6 text-center" data-pt="🍣 Galeria" data-en="🍣 Gallery">🍣 Galeria</h2>
-  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-
-    <img src="images/WhatsApp Image 2025-04-25 at 03.41.25_0249ca50.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_88649eaf.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_965306ec.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_b43c9f59.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.28_3881a224.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.27_485e5f2a.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.27_4ed83f85.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.27_0e2b68b3.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-    <img src="images/WhatsApp Image 2025-07-07 at 15.48.29_7079c717.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
-  </div>
-</section>
-
-
-
-     <section class="my-12">
-      <h2 class="text-5xl font-serif mb-6 text-center" id="menu-gallery" data-pt="🍣 O nosso menu" data-en="🍣 Our menu">🍣 O nosso menu</h2>
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-
-
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.29_6daa514b.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.29_ca1c567c.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.28_f3a285f7.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
-
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.28_c1fff619.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.28_bcf011e7.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-<img src="images/WhatsApp Image 2025-07-07 at 15.48.29_88c6e5e6.jpg" alt="Dish" class="w-full h-auto rounded-lg shadow-md transition-transform transform hover:scale-105 cursor-pointer" onclick="showImage(this.src)">
-
-      </div>
-
-     
-     </section>
-<section class="relative bg-cover bg-center bg-fixed py-16 px-6 text-white" style="background-image: url('images/sushiroll.jpeg');">
-  <!-- Dark overlay for text readability -->
-  <div class="absolute inset-0 bg-black bg-opacity-60"></div>
-
-  <!-- Content -->
-  <div class="relative z-10 max-w-3xl mx-auto text-center backdrop-blur-sm p-8 rounded-xl border border-white/10 shadow-xl">
-    <h2 class="text-4xl md:text-5xl font-[Playfair Display] mb-4 leading-tight" data-pt="🍣 Sushi fresco em Telheiras" data-en="🍣 Fresh sushi in Telheiras">
-      🍣 Sushi fresco em Telheiras
-    </h2>
-    <p class="text-lg md:text-xl font-[Inter] mb-6 text-gray-200" data-pt="Reserve a sua mesa ou peça takeaway: sushi, sashimi, combinados, rodízio, poke e opções sem glúten preparadas com cuidado." data-en="Book a table or order takeaway: sushi, sashimi, combinations, all-you-can-eat rodízio, poke and gluten-free options prepared with care.">
-      Reserve a sua mesa ou peça takeaway: sushi, sashimi, combinados, rodízio, poke e opções sem glúten preparadas com cuidado.
-    </p>
-    <a href="tel:217160316" class="inline-block bg-red-600 hover:bg-red-700 text-white text-xl font-bold px-8 py-4 rounded-full shadow-md transition duration-300">
-      📞 +351 217 160 316
-    </a>
-    <p class="text-sm mt-4 text-gray-300" data-pt="Aberto todos os dias: 12:00–15:30 &amp;amp; 19:00–22:30&lt;br&gt;R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras)" data-en="Open every day: 12:00–15:30 &amp;amp; 19:00–22:30&lt;br&gt;R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisbon (Telheiras)">Aberto todos os dias: 12:00–15:30 &amp; 19:00–22:30<br>R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras)</p>
-  </div>
-</section>
-
-
-   
-
-<section id="reservas" class="my-12 px-4">
-  <div class="max-w-3xl mx-auto">
-    <h2 class="text-4xl md:text-5xl font-serif text-center mb-4" data-pt="📅 Reservar uma mesa" data-en="📅 Book a table">📅 Reservar uma mesa</h2>
-    <p class="text-center text-lg text-gray-700 mb-8" data-pt="Preencha os dados e envie o pedido diretamente para o nosso WhatsApp. A reserva fica confirmada quando respondermos no WhatsApp." data-en="Fill in your details and send the request directly to our WhatsApp. Your booking is confirmed when we reply on WhatsApp.">Preencha os dados e envie o pedido diretamente para o nosso WhatsApp. A reserva fica confirmada quando respondermos no WhatsApp.</p>
-
-    <form id="reservation-form" class="bg-white rounded-2xl shadow-lg border border-gray-200 p-6 md:p-8 space-y-5 text-left">
-      <div class="grid md:grid-cols-2 gap-5">
-        <label class="block">
-          <span class="font-semibold" data-pt="Nome" data-en="Name">Nome</span>
-          <input id="res-name" name="name" type="text" required autocomplete="name" class="mt-2 w-full rounded-lg border border-gray-300 px-4 py-3" placeholder="O seu nome">
-        </label>
-        <label class="block">
-          <span class="font-semibold" data-pt="Telemóvel / WhatsApp" data-en="Mobile / WhatsApp">Telemóvel / WhatsApp</span>
-          <input id="res-phone" name="phone" type="tel" required autocomplete="tel" class="mt-2 w-full rounded-lg border border-gray-300 px-4 py-3" placeholder="+351 ...">
-        </label>
-        <label class="block">
-          <span class="font-semibold" data-pt="Data" data-en="Date">Data</span>
-          <input id="res-date" name="date" type="date" required class="mt-2 w-full rounded-lg border border-gray-300 px-4 py-3">
-        </label>
-        <label class="block">
-          <span class="font-semibold" data-pt="Hora" data-en="Time">Hora</span>
-          <select id="res-time" name="time" required class="mt-2 w-full rounded-lg border border-gray-300 px-4 py-3 bg-white">
-            <option value="" data-pt="Escolha a hora" data-en="Choose a time">Escolha a hora</option>
-            <optgroup label="Almoço / Lunch">
-              <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option>
-            </optgroup>
-            <optgroup label="Jantar / Dinner">
-              <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option>
-            </optgroup>
-          </select>
-        </label>
-        <label class="block">
-          <span class="font-semibold" data-pt="Número de pessoas" data-en="Number of guests">Número de pessoas</span>
-          <select id="res-guests" name="guests" required class="mt-2 w-full rounded-lg border border-gray-300 px-4 py-3 bg-white">
-            <option value="" data-pt="Escolha" data-en="Choose">Escolha</option>
-            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
-            <option value="10+" data-pt="Mais de 10" data-en="More than 10">Mais de 10</option>
-          </select>
-        </label>
-        <label class="block">
-          <span class="font-semibold" data-pt="Ocasião (opcional)" data-en="Occasion (optional)">Ocasião (opcional)</span>
-          <select id="res-occasion" name="occasion" class="mt-2 w-full rounded-lg border border-gray-300 px-4 py-3 bg-white">
-            <option value="" data-pt="Sem ocasião especial" data-en="No special occasion">Sem ocasião especial</option>
-            <option value="Aniversário / Birthday" data-pt="Aniversário" data-en="Birthday">Aniversário</option>
-            <option value="Família / Family" data-pt="Família" data-en="Family">Família</option>
-            <option value="Negócios / Business" data-pt="Negócios" data-en="Business">Negócios</option>
-            <option value="Romântico / Romantic" data-pt="Romântico" data-en="Romantic">Romântico</option>
-          </select>
-        </label>
-      </div>
-      <label class="block">
-        <span class="font-semibold" data-pt="Notas, alergias ou pedidos especiais" data-en="Notes, allergies or special requests">Notas, alergias ou pedidos especiais</span>
-        <textarea id="res-notes" name="notes" rows="3" class="mt-2 w-full rounded-lg border border-gray-300 px-4 py-3" placeholder="Ex.: sem glúten, cadeira de bebé, mesa tranquila..."></textarea>
-      </label>
-      <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white text-xl font-bold px-8 py-4 rounded-full shadow-md transition">
-        <i class="fab fa-whatsapp"></i>
-        <span data-pt="Enviar reserva pelo WhatsApp" data-en="Send booking via WhatsApp">Enviar reserva pelo WhatsApp</span>
-      </button>
-      <p class="text-sm text-gray-500 text-center" data-pt="Ao tocar no botão, o WhatsApp abre com a mensagem já preenchida. Toque em enviar no WhatsApp para recebermos o pedido." data-en="When you tap the button, WhatsApp opens with the message already filled in. Tap send in WhatsApp so we receive your request.">Ao tocar no botão, o WhatsApp abre com a mensagem já preenchida. Toque em enviar no WhatsApp para recebermos o pedido.</p>
-    </form>
-  </div>
-</section>
-
-<section class="my-12 px-4">
-  <h2 class="text-4xl font-[Playfair Display] text-center mb-6" data-pt="📍 Como chegar" data-en="📍 Find us">📍 Como chegar</h2>
-  <div class="max-w-3xl mx-auto text-center text-lg mb-6 space-y-2">
-    <p><strong>Akami Sushi Lisboa</strong><br>R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa<br>Telheiras / Carnide</p>
-    <p data-pt="&lt;strong&gt;Horário:&lt;/strong&gt; todos os dias, 12:00–15:30 e 19:00–22:30" data-en="&lt;strong&gt;Opening hours:&lt;/strong&gt; every day, 12:00–15:30 and 19:00–22:30"><strong>Horário:</strong> todos os dias, 12:00–15:30 e 19:00–22:30</p>
-    <p data-pt="&lt;strong&gt;Reservas e takeaway:&lt;/strong&gt; &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;tel:+351217160316&quot;&gt;217 160 316&lt;/a&gt; · &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;https://wa.me/351920309613&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;WhatsApp 920 309 613&lt;/a&gt;" data-en="&lt;strong&gt;Reservations and takeaway:&lt;/strong&gt; &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;tel:+351217160316&quot;&gt;217 160 316&lt;/a&gt; · &lt;a class=&quot;text-red-700 font-semibold&quot; href=&quot;https://wa.me/351920309613&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;WhatsApp 920 309 613&lt;/a&gt;"><strong>Reservas e takeaway:</strong> <a class="text-red-700 font-semibold" href="tel:+351217160316">217 160 316</a> · <a class="text-red-700 font-semibold" href="https://wa.me/351920309613" target="_blank" rel="noopener">WhatsApp 920 309 613</a></p>
-  </div>
-  <div class="w-full h-[400px] max-w-5xl mx-auto rounded-lg overflow-hidden shadow-lg">
-    <iframe title="Mapa do Akami Sushi Lisboa em Telheiras" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3111.168479055289!2d-9.180463799999998!3d38.75983959999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd193350a62db15f%3A0x5bda4d8dfce15f51!2sAkami%20Sushi!5e0!3m2!1spt!2spt!4v1751978046351!5m2!1spt!2spt"
-      width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"></iframe>
-  </div>
-</section>
-
-    <footer class="bg-black text-white py-8 mt-12">
-  <div class="max-w-screen-xl mx-auto px-4 flex flex-col items-center space-y-4">
-    <p class="text-lg font-[Inter]" data-pt="© 2026 Akami Sushi Lisboa. Todos os direitos reservados." data-en="© 2026 Akami Sushi Lisboa. All rights reserved.">© 2026 Akami Sushi Lisboa. Todos os direitos reservados.</p>
-
-    <!-- Social & Delivery Links -->
-<div class="flex justify-center items-center gap-6 text-2xl mt-6">
-
-  <a href="https://www.instagram.com/akamisushilisboa" target="_blank" title="Instagram" class="hover:text-pink-400">
-    <i class="fab fa-instagram"></i>
-  </a>
-
-  <a href="https://www.facebook.com/Akamisushipt" target="_blank" title="Facebook" class="hover:text-blue-400">
-    <i class="fab fa-facebook"></i>
-  </a>
-
-  <a href="https://wa.me/351920309613" target="_blank" title="WhatsApp" class="hover:text-green-400">
-    <i class="fab fa-whatsapp"></i>
-  </a>
-
-  <a href="https://www.ubereats.com/pt-en/store/akami-sushi/D6UAYSRHQaOGAFFG3-90eA" target="_blank" title="Uber Eats" class="hover:text-green-300">
-    <i class="fas fa-utensils"></i>
-  </a>
-
-  <a href="https://food.bolt.eu/pt-PT/386-lisbon/p/144578-akami-sushi" target="_blank" title="Bolt Food" class="hover:text-yellow-400">
-    <i class="fas fa-person-biking"></i> <!-- Delivery person -->
-  </a>
-
-  <a href="https://glovoapp.com/pt/pt/lisboa/akami-sushi-poke-lis/" target="_blank" title="Glovo" class="hover:text-yellow-300">
-    <i class="fas fa-shopping-bag"></i>
-  </a>
-
-</div>
-
-    
-    <p class="text-sm text-gray-400" data-pt="R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras) · Todos os dias 12:00–15:30 e 19:00–22:30" data-en="R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisbon (Telheiras) · Every day 12:00–15:30 and 19:00–22:30">R. Conselheiro José Silvestre Ribeiro 8A, 1600-431 Lisboa (Telheiras) · Todos os dias 12:00–15:30 e 19:00–22:30</p>
   </div>
 </footer>
 
-  </div>
-<!-- WhatsApp Floating Button -->
-<!-- WhatsApp Button -->
-<a href="https://wa.me/351920309613" target="_blank"
-   class="fixed bottom-5 right-5 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-full shadow-lg z-50 flex items-center space-x-2">
-  <i class="fab fa-whatsapp text-2xl"></i>
-  <span class="hidden md:inline font-medium" data-pt="Reservar no WhatsApp" data-en="Book on WhatsApp">Reservar no WhatsApp</span>
-</a>
+<a class="whatsapp-float" href="#reservas" data-pt="Reservar no WhatsApp" data-en="Book on WhatsApp">Reservar no WhatsApp</a>
+<div class="lightbox" id="lightbox" aria-hidden="true"><button type="button" id="lightbox-close" aria-label="Close">×</button><img id="lightbox-img" alt=""></div>
 
 <script>
-  (function () {
-    var titles = {
-      pt: 'Akami Sushi Lisboa | Sushi sem glúten em Telheiras',
-      en: 'Akami Sushi Lisboa | Gluten-free sushi in Telheiras'
-    };
-    var descriptions = {
-      pt: 'Akami Sushi Lisboa, em Telheiras: sushi fresco, opções sem glúten preparadas com cuidado, pratos vegan, rodízio, combinados, poke e pratos quentes. Aberto todos os dias 12:00–15:30 e 19:00–22:30.',
-      en: 'Akami Sushi Lisboa in Telheiras: fresh sushi, gluten-free options prepared with care, vegan dishes, all-you-can-eat rodízio, combinations, poke and hot dishes. Open every day 12:00–15:30 and 19:00–22:30.'
-    };
-    function setLanguage(lang) {
-      if (lang !== 'en') lang = 'pt';
-      document.documentElement.lang = lang;
-      document.title = titles[lang];
-      var meta = document.querySelector('meta[name="description"]');
-      if (meta) meta.setAttribute('content', descriptions[lang]);
-      document.querySelectorAll('[data-pt][data-en]').forEach(function (el) {
-        el.innerHTML = el.getAttribute('data-' + lang);
-      });
-      document.querySelectorAll('[data-lang-switch]').forEach(function (button) {
-        button.setAttribute('aria-pressed', button.getAttribute('data-lang-switch') === lang ? 'true' : 'false');
-      });
-      try { localStorage.setItem('akami-language', lang); } catch (e) {}
-    }
-    document.querySelectorAll('[data-lang-switch]').forEach(function (button) {
-      button.addEventListener('click', function () { setLanguage(button.getAttribute('data-lang-switch')); });
-    });
-    var saved = null;
-    try { saved = localStorage.getItem('akami-language'); } catch (e) {}
-    setLanguage(saved || 'pt');
-  })();
-</script>
-<script>
-  (function () {
-    var form = document.getElementById('reservation-form');
-    if (!form) return;
-    var dateInput = document.getElementById('res-date');
-    var today = new Date();
-    var localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-    dateInput.min = localToday;
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      var lang = document.documentElement.lang === 'en' ? 'en' : 'pt';
-      var name = document.getElementById('res-name').value.trim();
-      var phone = document.getElementById('res-phone').value.trim();
-      var dateValue = dateInput.value;
-      var time = document.getElementById('res-time').value;
-      var guests = document.getElementById('res-guests').value;
-      var occasion = document.getElementById('res-occasion').value;
-      var notes = document.getElementById('res-notes').value.trim();
-      var dateParts = dateValue.split('-');
-      var displayDate = dateParts.length === 3 ? dateParts[2] + '/' + dateParts[1] + '/' + dateParts[0] : dateValue;
-      var lines = lang === 'en' ? [
-        'Hello Akami Sushi Lisboa! I would like to book a table.',
-        '',
-        'Name: ' + name,
-        'Mobile/WhatsApp: ' + phone,
-        'Date: ' + displayDate,
-        'Time: ' + time,
-        'Guests: ' + guests
-      ] : [
-        'Olá Akami Sushi Lisboa! Gostaria de reservar uma mesa.',
-        '',
-        'Nome: ' + name,
-        'Telemóvel/WhatsApp: ' + phone,
-        'Data: ' + displayDate,
-        'Hora: ' + time,
-        'Pessoas: ' + guests
-      ];
-      if (occasion) lines.push((lang === 'en' ? 'Occasion: ' : 'Ocasião: ') + occasion);
-      if (notes) lines.push((lang === 'en' ? 'Notes/allergies: ' : 'Notas/alergias: ') + notes);
-      lines.push('', lang === 'en' ? 'Please confirm my booking. Thank you!' : 'Por favor confirmem a minha reserva. Obrigado!');
-      var url = 'https://wa.me/351920309613?text=' + encodeURIComponent(lines.join('\n'));
-      window.open(url, '_blank', 'noopener');
-    });
-  })();
+(function(){
+  var titles={pt:'Akami Sushi Lisboa | Sushi sem glúten em Telheiras',en:'Akami Sushi Lisboa | Gluten-free sushi in Telheiras'};
+  var descriptions={pt:'Akami Sushi Lisboa, em Telheiras: sushi fresco, opções sem glúten preparadas com cuidado, pratos vegan, rodízio, combinados, poke e pratos quentes. Aberto todos os dias 12:00–15:30 e 19:00–22:30.',en:'Akami Sushi Lisboa in Telheiras: fresh sushi, gluten-free options prepared with care, vegan dishes, all-you-can-eat rodízio, combinations, poke and hot dishes. Open every day 12:00–15:30 and 19:00–22:30.'};
+  function setLanguage(lang){
+    if(lang!=='en')lang='pt';
+    document.documentElement.lang=lang;
+    document.title=titles[lang];
+    var meta=document.querySelector('meta[name="description"]'); if(meta)meta.setAttribute('content',descriptions[lang]);
+    document.querySelectorAll('[data-pt][data-en]').forEach(function(el){el.innerHTML=el.getAttribute('data-'+lang);});
+    document.querySelectorAll('[data-lang-switch]').forEach(function(button){button.setAttribute('aria-pressed',button.getAttribute('data-lang-switch')===lang?'true':'false');});
+    var notes=document.getElementById('res-notes');
+    if(notes)notes.placeholder=lang==='en'?'E.g. gluten-free, high chair, quiet table...':'Ex.: sem glúten, cadeira de bebé, mesa tranquila...';
+    try{localStorage.setItem('akami-language',lang);}catch(e){}
+  }
+  document.querySelectorAll('[data-lang-switch]').forEach(function(button){button.addEventListener('click',function(){setLanguage(button.getAttribute('data-lang-switch'));});});
+  var saved=null; try{saved=localStorage.getItem('akami-language');}catch(e){}
+  setLanguage(saved||'pt');
+
+  var lightbox=document.getElementById('lightbox'), lightboxImg=document.getElementById('lightbox-img');
+  document.querySelectorAll('[data-lightbox] img').forEach(function(img){
+    img.parentElement.addEventListener('click',function(){lightboxImg.src=img.src;lightboxImg.alt=img.alt;lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false');});
+  });
+  function closeLightbox(){lightbox.classList.remove('open');lightbox.setAttribute('aria-hidden','true');lightboxImg.src='';}
+  document.getElementById('lightbox-close').addEventListener('click',closeLightbox);
+  lightbox.addEventListener('click',function(event){if(event.target===lightbox)closeLightbox();});
+  document.addEventListener('keydown',function(event){if(event.key==='Escape')closeLightbox();});
+
+  var form=document.getElementById('reservation-form'), dateInput=document.getElementById('res-date');
+  var today=new Date(), localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  dateInput.min=localToday;
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    var lang=document.documentElement.lang==='en'?'en':'pt';
+    var name=document.getElementById('res-name').value.trim();
+    var phone=document.getElementById('res-phone').value.trim();
+    var parts=dateInput.value.split('-');
+    var displayDate=parts.length===3?parts[2]+'/'+parts[1]+'/'+parts[0]:dateInput.value;
+    var time=document.getElementById('res-time').value;
+    var guests=document.getElementById('res-guests').value;
+    var occasion=document.getElementById('res-occasion').value;
+    var notes=document.getElementById('res-notes').value.trim();
+    var lines=lang==='en'?[
+      'Hello Akami Sushi Lisboa! I would like to book a table.','',
+      'Name: '+name,'Mobile/WhatsApp: '+phone,'Date: '+displayDate,'Time: '+time,'Guests: '+guests
+    ]:[
+      'Olá Akami Sushi Lisboa! Gostaria de reservar uma mesa.','',
+      'Nome: '+name,'Telemóvel/WhatsApp: '+phone,'Data: '+displayDate,'Hora: '+time,'Pessoas: '+guests
+    ];
+    if(occasion)lines.push((lang==='en'?'Occasion: ':'Ocasião: ')+occasion);
+    if(notes)lines.push((lang==='en'?'Notes/allergies: ':'Notas/alergias: ')+notes);
+    lines.push('',lang==='en'?'Please confirm my booking. Thank you!':'Por favor confirmem a minha reserva. Obrigado!');
+    window.open('https://wa.me/351920309613?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+  });
+})();
 </script>
 </body>
 </html>
